@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 4,
-  "as_of": "2026-11-28T15:24:42Z",
+  "as_of": "2026-11-28T17:24:42Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -59,13 +59,6 @@
     "side": "LONG",
     "class": "crypto",
     "as_of": "2026-11-28T11:06:49Z"
-   },
-   "WIF": {
-    "trap": 0.136613,
-    "protection": 0.1076,
-    "liquidation": 0.1025,
-    "side": "LONG",
-    "class": "crypto"
    },
    "ZEC": {
     "trap": 713.12,
@@ -227,8 +220,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-11-28T14:53:10.022Z",
-   "fetched_at": 1795878048.540559,
+   "update_time": "2026-11-28T16:53:10.060Z",
+   "fetched_at": 1795885248.177607,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -245,5 +238,5 @@
    }
   }
  },
- "sig": "YCiYfyRb2ye7PEWsr2hIlotecSC1XD2licQ6af9AzGKgRtXOe-ZjxdaX44l9TO53SFBWA5S7MNB2QO30pdriCg"
+ "sig": "pH3BkMpD-6atkY7NBcS4CGriedzyF1gY1pJTUlu32x0Zk4cUGgJTI9FY-AWJWRX0jl_1GFioirkCMNnilp7cAA"
 }
