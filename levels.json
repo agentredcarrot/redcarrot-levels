@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 4,
-  "as_of": "2026-11-28T13:24:43Z",
+  "as_of": "2026-11-28T15:24:42Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -51,14 +51,6 @@
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-11-28T11:06:49Z"
-   },
-   "SKHYNIXUSD": {
-    "trap": 827.1805,
-    "protection": 651.404644,
-    "liquidation": 620.385375,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-11-28T03:05:40Z"
    },
    "HYPE": {
     "trap": 61.2715,
@@ -206,26 +198,12 @@
     "side": "LONG",
     "class": "unknown"
    },
-   "VVV": {
-    "trap": 26.492,
-    "protection": 20.86,
-    "liquidation": 19.87,
-    "side": "LONG",
-    "class": "unknown"
-   },
    "XAG": {
     "trap": 43.321285,
     "protection": 34.12,
     "liquidation": 32.49,
     "side": "LONG",
     "class": "commodity"
-   },
-   "NBIS": {
-    "trap": 88.310175,
-    "protection": 69.54,
-    "liquidation": 66.23,
-    "side": "LONG",
-    "class": "unknown"
    },
    "GOOGL": {
     "trap": 270.58,
@@ -234,13 +212,6 @@
     "side": "LONG",
     "class": "unknown",
     "as_of": "2026-11-28T11:06:49Z"
-   },
-   "CRWV": {
-    "trap": 43.177475,
-    "protection": 34.0,
-    "liquidation": 32.38,
-    "side": "LONG",
-    "class": "equity"
    },
    "CBRS": {
     "trap": 92.2157,
@@ -256,8 +227,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-11-28T12:53:10.018Z",
-   "fetched_at": 1795870848.8934424,
+   "update_time": "2026-11-28T14:53:10.022Z",
+   "fetched_at": 1795878048.540559,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -274,5 +245,5 @@
    }
   }
  },
- "sig": "-3VeXLAsliI3wPQ9kFEyxVNDiLkTaS2P0ei9iPuQvV_nD47yNrO1u1h1Dbp8dt7IMgeWovLbaS9aYaxe5xfuDg"
+ "sig": "YCiYfyRb2ye7PEWsr2hIlotecSC1XD2licQ6af9AzGKgRtXOe-ZjxdaX44l9TO53SFBWA5S7MNB2QO30pdriCg"
 }
