@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 4,
-  "as_of": "2026-11-29T13:24:42Z",
+  "as_of": "2026-11-29T15:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -84,9 +84,9 @@
     "as_of": "2026-11-29T11:06:12Z"
    },
    "SNDK": {
-    "trap": 84.360325,
-    "protection": 66.43,
-    "liquidation": 63.27,
+    "trap": 80.36,
+    "protection": 63.28,
+    "liquidation": 60.27,
     "side": "LONG",
     "class": "equity"
    },
@@ -99,9 +99,9 @@
     "as_of": "2026-11-29T11:06:12Z"
    },
    "SAMSUNGUSD": {
-    "trap": 133.63,
-    "protection": 105.2,
-    "liquidation": 100.2,
+    "trap": 136.2,
+    "protection": 107.3,
+    "liquidation": 102.2,
     "side": "LONG",
     "class": "equity"
    },
@@ -126,8 +126,7 @@
     "protection": 0.043295,
     "liquidation": 0.041233,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-11-29T11:06:12Z"
+    "class": "crypto"
    },
    "GRAM": {
     "trap": 0.9259,
@@ -247,21 +246,21 @@
     "class": "equity"
    },
    "CBRS": {
-    "trap": 91.245,
-    "protection": 71.86,
-    "liquidation": 68.43,
+    "trap": 93.72,
+    "protection": 73.8,
+    "liquidation": 70.29,
     "side": "LONG",
     "class": "unknown"
    }
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 9,
+   "value": 10,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-11-29T12:53:10.020Z",
-   "fetched_at": 1795957248.2113512,
+   "update_time": "2026-11-29T14:53:10.025Z",
+   "fetched_at": 1795964447.9939673,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -278,5 +277,5 @@
    }
   }
  },
- "sig": "zWHi1hd7qPI5bLc5brQdX40xewbCauIKibmzmP0rhOVmRkOjOFUtfhws6OwrfyUa-B3w6Ordj64OSP5WfN6-BQ"
+ "sig": "QE5kf6LT1DcwdDnqDowO4TMXIRff0jbfdpbw7v-DCkPqDza2Rhi2Ep3khXOqmApvMRxKYBFFFYspkoECQq5WBw"
 }
