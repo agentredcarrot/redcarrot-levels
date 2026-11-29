@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 4,
-  "as_of": "2026-11-29T03:24:42Z",
+  "as_of": "2026-11-29T05:24:42Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -52,6 +52,13 @@
     "class": "equity",
     "as_of": "2026-11-29T03:08:22Z"
    },
+   "SKHYNIXUSD": {
+    "trap": 834.23,
+    "protection": 656.95,
+    "liquidation": 625.67,
+    "side": "LONG",
+    "class": "equity"
+   },
    "HYPE": {
     "trap": 61.192,
     "protection": 48.189,
@@ -93,8 +100,8 @@
    },
    "SAMSUNGUSD": {
     "trap": 133.63,
-    "protection": 105.23,
-    "liquidation": 100.22,
+    "protection": 105.2,
+    "liquidation": 100.2,
     "side": "LONG",
     "class": "equity"
    },
@@ -253,8 +260,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-11-29T02:53:10.107Z",
-   "fetched_at": 1795921248.5050676,
+   "update_time": "2026-11-29T04:53:10.066Z",
+   "fetched_at": 1795928448.7854588,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -271,5 +278,5 @@
    }
   }
  },
- "sig": "uPCRVUBFsqQp7GwUjbyh3uePFv3pu_iteoVogj8KXZsuthPQLmj_bHamLmo0te_1KoNeytjcRFQMr5B2exKNDg"
+ "sig": "nOZTYkgIAroBhrY4tmxQWZulKRiZYSeW7gXiD5dv4bDm94ODKArrk1gl0yS8mr5mCKb51dnlSt4XFB82X_5JCQ"
 }
