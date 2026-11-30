@@ -1,24 +1,32 @@
 {
  "payload": {
   "schema_version": 4,
-  "as_of": "2026-11-30T17:24:43Z",
+  "as_of": "2026-11-30T19:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
-    "trap": 58755.0,
-    "protection": 46269.57,
-    "liquidation": 44066.25,
+    "trap": 57432.89,
+    "protection": 45228.4,
+    "liquidation": 43074.67,
     "side": "LONG",
     "class": "crypto",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "SOL": {
-    "trap": 70.5915,
-    "protection": 55.5908,
-    "liquidation": 52.9436,
+    "trap": 69.403,
+    "protection": 54.655,
+    "liquidation": 52.052,
     "side": "LONG",
     "class": "crypto",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
+   },
+   "SUI": {
+    "trap": 0.63745,
+    "protection": 0.50199,
+    "liquidation": 0.47809,
+    "side": "LONG",
+    "class": "crypto",
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "TSLA": {
     "trap": 399.59,
@@ -35,12 +43,20 @@
     "class": "equity"
    },
    "SPCX": {
-    "trap": 131.41,
-    "protection": 103.48,
-    "liquidation": 98.5566,
+    "trap": 134.31,
+    "protection": 105.77,
+    "liquidation": 100.73,
     "side": "LONG",
     "class": "equity",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
+   },
+   "HYPE": {
+    "trap": 63.044,
+    "protection": 49.647,
+    "liquidation": 47.283,
+    "side": "LONG",
+    "class": "crypto",
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "WIF": {
     "trap": 0.13477,
@@ -50,27 +66,59 @@
     "class": "crypto"
    },
    "ZEC": {
-    "trap": 761.17,
-    "protection": 599.42,
-    "liquidation": 570.87,
+    "trap": 761.71,
+    "protection": 599.85,
+    "liquidation": 571.28,
     "side": "LONG",
     "class": "crypto",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
+   },
+   "SNDK": {
+    "trap": 88.202,
+    "protection": 69.459,
+    "liquidation": 66.151,
+    "side": "LONG",
+    "class": "equity",
+    "as_of": "2026-11-30T19:05:25Z"
+   },
+   "MRVL": {
+    "trap": 144.13,
+    "protection": 113.5,
+    "liquidation": 108.1,
+    "side": "LONG",
+    "class": "equity",
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "SAMSUNGUSD": {
-    "trap": 137.449,
-    "protection": 108.241,
-    "liquidation": 103.087,
+    "trap": 137.9,
+    "protection": 108.6,
+    "liquidation": 103.4,
     "side": "LONG",
     "class": "equity"
    },
    "MU": {
-    "trap": 672.43,
-    "protection": 529.54,
-    "liquidation": 504.32,
+    "trap": 688.62,
+    "protection": 542.29,
+    "liquidation": 516.47,
     "side": "LONG",
     "class": "equity",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
+   },
+   "LIT": {
+    "trap": 2.8388,
+    "protection": 1.9872,
+    "liquidation": 1.8925,
+    "side": "LONG",
+    "class": "crypto",
+    "as_of": "2026-11-30T19:05:25Z"
+   },
+   "ETH": {
+    "trap": 1604.28,
+    "protection": 1263.37,
+    "liquidation": 1203.21,
+    "side": "LONG",
+    "class": "crypto",
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "DOGE": {
     "trap": 0.0568695,
@@ -80,12 +128,12 @@
     "class": "crypto"
    },
    "GRAM": {
-    "trap": 0.95579,
-    "protection": 0.75269,
-    "liquidation": 0.71685,
+    "trap": 0.94082,
+    "protection": 0.7409,
+    "liquidation": 0.70561,
     "side": "LONG",
     "class": "crypto",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "HOOD": {
     "trap": 67.1036,
@@ -95,52 +143,60 @@
     "class": "equity"
    },
    "ARB": {
-    "trap": 0.10733,
-    "protection": 0.08452,
-    "liquidation": 0.08049,
+    "trap": 0.10637,
+    "protection": 0.083766,
+    "liquidation": 0.079778,
     "side": "LONG",
     "class": "crypto",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
+   },
+   "PUMP": {
+    "trap": 0.0026117,
+    "protection": 0.0020567,
+    "liquidation": 0.0019588,
+    "side": "LONG",
+    "class": "crypto",
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "XAU": {
-    "trap": 3611.2,
-    "protection": 2843.82,
-    "liquidation": 2708.4,
+    "trap": 3581.79,
+    "protection": 2820.66,
+    "liquidation": 2686.34,
     "side": "LONG",
     "class": "unknown",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "NEAR": {
-    "trap": 2.9546,
-    "protection": 2.3268,
-    "liquidation": 2.216,
+    "trap": 2.9191,
+    "protection": 2.2988,
+    "liquidation": 2.1893,
     "side": "LONG",
     "class": "unknown",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "PENGU": {
-    "trap": 0.0043035,
-    "protection": 0.003389,
-    "liquidation": 0.0032276,
+    "trap": 0.0042818,
+    "protection": 0.0033719,
+    "liquidation": 0.0032113,
     "side": "LONG",
     "class": "unknown",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "BNB": {
-    "trap": 544.44,
-    "protection": 428.75,
-    "liquidation": 408.33,
+    "trap": 539.2,
+    "protection": 424.62,
+    "liquidation": 404.4,
     "side": "LONG",
     "class": "unknown",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "AVAX": {
-    "trap": 6.3365,
-    "protection": 4.99,
-    "liquidation": 4.7523,
+    "trap": 6.2959,
+    "protection": 4.958,
+    "liquidation": 4.7219,
     "side": "LONG",
     "class": "unknown",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "AAVE": {
     "trap": 91.0179,
@@ -149,32 +205,48 @@
     "side": "LONG",
     "class": "unknown"
    },
+   "VVV": {
+    "trap": 23.011,
+    "protection": 18.121,
+    "liquidation": 17.258,
+    "side": "LONG",
+    "class": "unknown",
+    "as_of": "2026-11-30T19:05:25Z"
+   },
+   "XAG": {
+    "trap": 42.477,
+    "protection": 33.451,
+    "liquidation": 31.858,
+    "side": "LONG",
+    "class": "commodity",
+    "as_of": "2026-11-30T19:05:25Z"
+   },
    "NBIS": {
-    "trap": 88.43,
-    "protection": 69.64,
-    "liquidation": 66.32,
+    "trap": 95.028,
+    "protection": 74.835,
+    "liquidation": 71.271,
     "side": "LONG",
     "class": "unknown"
    },
    "GOOGL": {
-    "trap": 275.95,
-    "protection": 217.31,
-    "liquidation": 206.96,
+    "trap": 287.73,
+    "protection": 226.59,
+    "liquidation": 215.8,
     "side": "LONG",
     "class": "unknown",
-    "as_of": "2026-11-30T11:07:31Z"
+    "as_of": "2026-11-30T19:05:25Z"
    },
    "CRWV": {
-    "trap": 44.08,
-    "protection": 34.71,
-    "liquidation": 33.06,
+    "trap": 47.226,
+    "protection": 37.19,
+    "liquidation": 35.419,
     "side": "LONG",
     "class": "equity"
    },
    "CBRS": {
-    "trap": 93.72,
-    "protection": 73.8,
-    "liquidation": 70.29,
+    "trap": 96.136,
+    "protection": 75.707,
+    "liquidation": 72.102,
     "side": "LONG",
     "class": "unknown"
    },
@@ -192,8 +264,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-11-30T16:53:10.173Z",
-   "fetched_at": 1796058047.4776995,
+   "update_time": "2026-11-30T18:53:10.040Z",
+   "fetched_at": 1796065247.3071628,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -210,5 +282,5 @@
    }
   }
  },
- "sig": "O_0mW6vZOT_vl37OC1u58ZH0IjNIYJUpbhNVywb3U9dRAo_PxdfoRj8tJn_CJJiy7_EPJtByExY9l4U9NQ2KBw"
+ "sig": "b8zL3me1SY7P4GC2YuvlMW2l6UcxQYp15phY95RlbN2sa7SALf3cnbOw5KNdQy7vAxCZSqXUIy1xa8G-did2DQ"
 }
