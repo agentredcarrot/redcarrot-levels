@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 4,
-  "as_of": "2026-11-30T21:24:44Z",
+  "as_of": "2026-11-30T23:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -96,6 +96,14 @@
     "side": "LONG",
     "class": "equity"
    },
+   "MU": {
+    "trap": 688.62,
+    "protection": 542.29,
+    "liquidation": 516.47,
+    "side": "LONG",
+    "class": "equity",
+    "as_of": "2026-11-30T19:05:25Z"
+   },
    "ETH": {
     "trap": 1604.28,
     "protection": 1263.37,
@@ -120,9 +128,9 @@
     "as_of": "2026-11-30T19:05:25Z"
    },
    "HOOD": {
-    "trap": 67.1036,
-    "protection": 52.8441,
-    "liquidation": 50.3277,
+    "trap": 67.2,
+    "protection": 52.92,
+    "liquidation": 50.4,
     "side": "LONG",
     "class": "equity"
    },
@@ -135,12 +143,11 @@
     "as_of": "2026-11-30T19:05:25Z"
    },
    "PUMP": {
-    "trap": 0.0026117,
-    "protection": 0.0020567,
-    "liquidation": 0.0019588,
+    "trap": 0.0026393,
+    "protection": 0.0022,
+    "liquidation": 0.0021051602740790173,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-11-30T19:05:25Z"
+    "class": "crypto"
    },
    "XAU": {
     "trap": 3581.79,
@@ -234,8 +241,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-11-30T20:53:10.023Z",
-   "fetched_at": 1796072447.4707754,
+   "update_time": "2026-11-30T22:53:10.016Z",
+   "fetched_at": 1796079647.4709625,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -252,5 +259,5 @@
    }
   }
  },
- "sig": "M1scnj4C9uZSA-0aJ0pllPPIkODv-dX1xk_JqM_NFprOl_OSkNAFD9iarU0iyyFSN0W7T4rDxZqFVZSzdYanBA"
+ "sig": "fnlFbbRnYeTkiWW-wyZoA6VjJuIuj3eAE0s5tygRujeKFEsAI12TQvf4tLyaxjVTRo6e4m_IYxTlms_s9YAWDA"
 }
