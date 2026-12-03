@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-03T03:24:43Z",
+  "as_of": "2026-12-03T05:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -52,9 +52,9 @@
     "as_of": "2026-12-03T03:05:22Z"
    },
    "SKHYNIXUSD": {
-    "trap": 897.1,
-    "protection": 706.4,
-    "liquidation": 672.8,
+    "trap": 926.0,
+    "protection": 729.2,
+    "liquidation": 694.5,
     "side": "LONG",
     "class": "equity"
    },
@@ -74,14 +74,6 @@
     "class": "crypto",
     "as_of": "2026-12-03T03:05:22Z"
    },
-   "ZEC": {
-    "trap": 770.19,
-    "protection": 606.52,
-    "liquidation": 577.64,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-03T03:05:22Z"
-   },
    "SNDK": {
     "trap": 89.5661,
     "protection": 70.5333,
@@ -92,8 +84,8 @@
    },
    "MRVL": {
     "trap": 154.6,
-    "protection": 121.75,
-    "liquidation": 115.95,
+    "protection": 121.7,
+    "liquidation": 115.9,
     "side": "LONG",
     "class": "equity"
    },
@@ -215,18 +207,10 @@
     "class": "crypto",
     "as_of": "2026-12-03T03:05:22Z"
    },
-   "VVV": {
-    "trap": 22.9369,
-    "protection": 18.0628,
-    "liquidation": 17.2027,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-03T03:05:22Z"
-   },
    "XAG": {
     "trap": 45.0861,
-    "protection": 35.5053,
-    "liquidation": 33.8146,
+    "protection": 35.51,
+    "liquidation": 33.81,
     "side": "LONG",
     "class": "commodity"
    },
@@ -256,8 +240,8 @@
    },
    "CBRS": {
     "trap": 122.7,
-    "protection": 96.6235,
-    "liquidation": 92.0224,
+    "protection": 96.6,
+    "liquidation": 92.0,
     "side": "LONG",
     "class": "equity"
    },
@@ -274,8 +258,7 @@
     "protection": 104.44,
     "liquidation": 99.4653,
     "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-03T03:05:22Z"
+    "class": "equity"
    },
    "XRP": {
     "trap": 0.9142,
@@ -367,12 +350,12 @@
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 11,
+   "value": 10,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-03T02:53:10.053Z",
-   "fetched_at": 1796266849.2044184,
+   "update_time": "2026-12-03T04:53:10.036Z",
+   "fetched_at": 1796274048.4236033,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -389,5 +372,5 @@
    }
   }
  },
- "sig": "ZFuSUyg2MyBCfs7hzuDN9DrDu8ukz-rsWk6JefG21nt83RarXuPD2DQou_4dPRHzhMLAwt0KUha9Fvb9-Tw6Aw"
+ "sig": "4ZQZ-H4-7gUfy-JgUwTwFuvn6x1KWH3p3uUiemcfePE7JbX8neW66erzgKGE-z0KeRG_VZKqaN5592BPP6dhCw"
 }
