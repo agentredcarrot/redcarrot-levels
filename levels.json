@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-03T07:24:43Z",
+  "as_of": "2026-12-03T09:24:43Z",
   "interval_hours": 12,
   "levels": {
    "TSLA": {
@@ -63,20 +63,20 @@
     "side": "LONG",
     "class": "equity"
    },
-   "GRAM": {
-    "trap": 0.91571,
-    "protection": 0.72112,
-    "liquidation": 0.68678,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-03T03:05:22Z"
-   },
    "XAU": {
     "trap": 3620.16,
     "protection": 2850.88,
     "liquidation": 2715.12,
     "side": "LONG",
     "class": "commodity",
+    "as_of": "2026-12-03T03:05:22Z"
+   },
+   "NEAR": {
+    "trap": 3.1314,
+    "protection": 2.466,
+    "liquidation": 2.3486,
+    "side": "LONG",
+    "class": "crypto",
     "as_of": "2026-12-03T03:05:22Z"
    },
    "XAG": {
@@ -207,12 +207,12 @@
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 9,
+   "value": 8,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-03T06:53:10.026Z",
-   "fetched_at": 1796281247.981396,
+   "update_time": "2026-12-03T08:53:10.028Z",
+   "fetched_at": 1796288449.2723038,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -229,5 +229,5 @@
    }
   }
  },
- "sig": "KhfE4va_G3dM7U1CQbwdSJtNBE4zB8CPU0qih1TlB6gTfkj3Tw4IxT0rzmPdOOuX4xafXbA5NcguoYkdyI1_BA"
+ "sig": "Kzg6w2RimBRqWGQYXHHTQB7d-tH2sLUxmYO46K32oshhu9Gf_2j6ZG478lrsw49jZPGi6SPmGNVw747fq9rUCw"
 }
