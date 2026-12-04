@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-04T03:24:43Z",
+  "as_of": "2026-12-04T05:24:42Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -52,13 +52,6 @@
     "class": "equity",
     "as_of": "2026-12-04T03:08:08Z"
    },
-   "SKHYNIXUSD": {
-    "trap": 972.0,
-    "protection": 765.5,
-    "liquidation": 729.0,
-    "side": "LONG",
-    "class": "equity"
-   },
    "HYPE": {
     "trap": 60.87,
     "protection": 47.93,
@@ -80,21 +73,6 @@
     "liquidation": 655.3,
     "side": "LONG",
     "class": "crypto"
-   },
-   "SNDK": {
-    "trap": 96.6,
-    "protection": 76.07,
-    "liquidation": 72.45,
-    "side": "LONG",
-    "class": "equity"
-   },
-   "MRVL": {
-    "trap": 153.49,
-    "protection": 120.88,
-    "liquidation": 115.12,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-04T03:08:08Z"
    },
    "SAMSUNGUSD": {
     "trap": 145.8,
@@ -175,21 +153,6 @@
     "class": "commodity",
     "as_of": "2026-12-04T03:08:08Z"
    },
-   "NEAR": {
-    "trap": 3.3426,
-    "protection": 2.6322,
-    "liquidation": 2.5069,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-04T03:08:08Z"
-   },
-   "PENGU": {
-    "trap": 0.0039,
-    "protection": 0.003,
-    "liquidation": 0.0029,
-    "side": "LONG",
-    "class": "crypto"
-   },
    "BNB": {
     "trap": 506.45,
     "protection": 398.83,
@@ -229,14 +192,6 @@
     "class": "commodity",
     "as_of": "2026-12-04T03:08:08Z"
    },
-   "NBIS": {
-    "trap": 108.58,
-    "protection": 85.507,
-    "liquidation": 81.435,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-04T03:08:08Z"
-   },
    "GOOGL": {
     "trap": 282.6,
     "protection": 222.55,
@@ -253,26 +208,10 @@
     "class": "equity",
     "as_of": "2026-12-04T03:08:08Z"
    },
-   "CBRS": {
-    "trap": 120.78,
-    "protection": 95.114,
-    "liquidation": 90.585,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-04T03:08:08Z"
-   },
    "MSFT": {
     "trap": 453.6,
     "protection": 357.21,
     "liquidation": 340.2,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-04T03:08:08Z"
-   },
-   "SKHY": {
-    "trap": 133.94,
-    "protection": 105.47,
-    "liquidation": 100.45,
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-04T03:08:08Z"
@@ -379,8 +318,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-04T02:53:10.149Z",
-   "fetched_at": 1796353250.8360922,
+   "update_time": "2026-12-04T04:53:10.027Z",
+   "fetched_at": 1796360448.4041958,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -397,5 +336,5 @@
    }
   }
  },
- "sig": "uaxDVJpVg6mxHi6C1shmht-M-hp6goVVNl5doRsaG7lEXKRsAc8HJW1QuY9RtvPl9zT6YESEj1cJhmM5j46VCA"
+ "sig": "qGgTAmVzXEivUztzj76k5odU5hdgBhxwJaa7u6XTYy8ECt2hxPed3WCX9-SDa7Z-eG9L9ibWssoLb8OELjzIBg"
 }
