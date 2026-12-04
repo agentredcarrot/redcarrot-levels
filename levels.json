@@ -1,17 +1,9 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-04T07:24:43Z",
+  "as_of": "2026-12-04T09:24:42Z",
   "interval_hours": 12,
   "levels": {
-   "SOL": {
-    "trap": 67.299,
-    "protection": 52.998,
-    "liquidation": 50.474,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-04T03:08:08Z"
-   },
    "TSLA": {
     "trap": 409.16,
     "protection": 322.21,
@@ -28,13 +20,6 @@
     "class": "equity",
     "as_of": "2026-12-04T03:08:08Z"
    },
-   "HYPE": {
-    "trap": 60.87,
-    "protection": 47.93,
-    "liquidation": 45.65,
-    "side": "LONG",
-    "class": "crypto"
-   },
    "WIF": {
     "trap": 0.13296,
     "protection": 0.10471,
@@ -43,33 +28,10 @@
     "class": "crypto",
     "as_of": "2026-12-04T03:08:08Z"
    },
-   "ZEC": {
-    "trap": 873.7,
-    "protection": 688.0,
-    "liquidation": 655.3,
-    "side": "LONG",
-    "class": "crypto"
-   },
    "LIT": {
     "trap": 2.3927,
     "protection": 1.6749,
     "liquidation": 1.5951,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-04T03:08:08Z"
-   },
-   "DOGE": {
-    "trap": 0.055335,
-    "protection": 0.043576,
-    "liquidation": 0.041501,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-04T03:08:08Z"
-   },
-   "GRAM": {
-    "trap": 0.83001,
-    "protection": 0.65364,
-    "liquidation": 0.62251,
     "side": "LONG",
     "class": "crypto",
     "as_of": "2026-12-04T03:08:08Z"
@@ -98,22 +60,6 @@
     "class": "crypto",
     "as_of": "2026-12-04T03:08:08Z"
    },
-   "BNB": {
-    "trap": 506.45,
-    "protection": 398.83,
-    "liquidation": 379.84,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-04T03:08:08Z"
-   },
-   "AVAX": {
-    "trap": 6.0729,
-    "protection": 4.7824,
-    "liquidation": 4.5547,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-04T03:08:08Z"
-   },
    "VVV": {
     "trap": 20.64,
     "protection": 16.25,
@@ -135,14 +81,6 @@
     "liquidation": 340.2,
     "side": "LONG",
     "class": "equity",
-    "as_of": "2026-12-04T03:08:08Z"
-   },
-   "XRP": {
-    "trap": 0.83762,
-    "protection": 0.65962,
-    "liquidation": 0.62821,
-    "side": "LONG",
-    "class": "crypto",
     "as_of": "2026-12-04T03:08:08Z"
    }
   },
@@ -181,14 +119,6 @@
     "liquidation": 206.0,
     "side": "SHORT",
     "class": "equity"
-   },
-   "LIT": {
-    "trap": 2.64,
-    "protection": 3.352381,
-    "liquidation": 3.52,
-    "side": "SHORT",
-    "class": "crypto",
-    "as_of": "2026-12-03T07:09:40Z"
    },
    "GRAM": {
     "trap": 0.882,
@@ -235,12 +165,12 @@
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 5,
+   "value": 4,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-04T06:53:10.093Z",
-   "fetched_at": 1796367648.578336,
+   "update_time": "2026-12-04T08:53:10.446Z",
+   "fetched_at": 1796374848.568168,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -257,5 +187,5 @@
    }
   }
  },
- "sig": "GTKY_A_xe7ubLKbGLbp2TGONP-IGId77LJin3kZvPyUvRDg6gEb62zfo9dgGn8pDCBv7zKIDvXnZkkjb8UYhDA"
+ "sig": "ueAeMuLitnRe5QWSOvEJS2lDFJqbCGNTQLhvCidAN4XmO5Jv8X8v_oDemQ7kQay5tlG7SK_Mr-yB_HdI8sp_CA"
 }
