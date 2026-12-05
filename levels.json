@@ -1,27 +1,27 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-05T19:24:43Z",
+  "as_of": "2026-12-05T21:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
     "trap": 42282.3,
-    "protection": 33297.3,
-    "liquidation": 31711.7,
+    "protection": 33297.0,
+    "liquidation": 31712.0,
     "side": "LONG",
     "class": "crypto"
    },
    "SOL": {
     "trap": 54.13,
-    "protection": 42.627,
-    "liquidation": 40.598,
+    "protection": 42.63,
+    "liquidation": 40.6,
     "side": "LONG",
     "class": "crypto"
    },
    "SUI": {
     "trap": 0.53355,
-    "protection": 0.42017,
-    "liquidation": 0.40016,
+    "protection": 0.4202,
+    "liquidation": 0.4002,
     "side": "LONG",
     "class": "crypto"
    },
@@ -123,8 +123,8 @@
    },
    "GRAM": {
     "trap": 0.72179,
-    "protection": 0.56841,
-    "liquidation": 0.54134,
+    "protection": 0.5684,
+    "liquidation": 0.5413,
     "side": "LONG",
     "class": "crypto"
    },
@@ -178,8 +178,8 @@
    },
    "BNB": {
     "trap": 413.39,
-    "protection": 325.54,
-    "liquidation": 310.04,
+    "protection": 325.5,
+    "liquidation": 310.0,
     "side": "LONG",
     "class": "crypto"
    },
@@ -195,14 +195,6 @@
     "trap": 73.382,
     "protection": 57.788,
     "liquidation": 55.037,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-05T19:06:38Z"
-   },
-   "VVV": {
-    "trap": 23.362,
-    "protection": 18.398,
-    "liquidation": 17.521,
     "side": "LONG",
     "class": "crypto",
     "as_of": "2026-12-05T19:06:38Z"
@@ -356,8 +348,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-05T18:53:10.019Z",
-   "fetched_at": 1796497248.3142798,
+   "update_time": "2026-12-05T20:53:10.027Z",
+   "fetched_at": 1796504448.6303184,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -374,5 +366,5 @@
    }
   }
  },
- "sig": "cZXzE6KuQg7v0Tp2b-BnCMydrIXNWicyz7Y0utx4igRNhnTnqIhOD07VjblqTC78MU21zSWSx6fSS4Ij6UbdCg"
+ "sig": "l32syIcfoRYl0HtmLDvQtMuhK4TVsOOzmcHAXsQWZoJr3LsYrkN6R8O8qKQFGFwQIgYP7D_yQyIWrj_PvPsuCw"
 }
