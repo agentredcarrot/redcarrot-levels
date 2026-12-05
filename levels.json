@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-05T13:24:43Z",
+  "as_of": "2026-12-05T15:24:43Z",
   "interval_hours": 12,
   "levels": {
    "TSLA": {
@@ -28,6 +28,14 @@
     "class": "equity",
     "as_of": "2026-12-05T11:06:20Z"
    },
+   "HYPE": {
+    "trap": 55.959,
+    "protection": 44.068,
+    "liquidation": 41.969,
+    "side": "LONG",
+    "class": "crypto",
+    "as_of": "2026-12-05T11:06:20Z"
+   },
    "SNDK": {
     "trap": 99.682,
     "protection": 78.5,
@@ -40,6 +48,14 @@
     "trap": 147.76,
     "protection": 116.36,
     "liquidation": 110.82,
+    "side": "LONG",
+    "class": "equity",
+    "as_of": "2026-12-05T11:06:20Z"
+   },
+   "SAMSUNGUSD": {
+    "trap": 141.95,
+    "protection": 111.79,
+    "liquidation": 106.46,
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-05T11:06:20Z"
@@ -60,13 +76,6 @@
     "class": "commodity",
     "as_of": "2026-12-05T11:06:20Z"
    },
-   "VVV": {
-    "trap": 20.38,
-    "protection": 16.05,
-    "liquidation": 15.29,
-    "side": "LONG",
-    "class": "crypto"
-   },
    "XAG": {
     "trap": 45.465,
     "protection": 35.804,
@@ -74,10 +83,34 @@
     "side": "LONG",
     "class": "commodity"
    },
+   "NBIS": {
+    "trap": 97.668,
+    "protection": 76.914,
+    "liquidation": 73.251,
+    "side": "LONG",
+    "class": "equity",
+    "as_of": "2026-12-05T11:06:20Z"
+   },
    "GOOGL": {
     "trap": 277.65,
     "protection": 218.65,
     "liquidation": 208.24,
+    "side": "LONG",
+    "class": "equity",
+    "as_of": "2026-12-05T11:06:20Z"
+   },
+   "CRWV": {
+    "trap": 46.369,
+    "protection": 36.516,
+    "liquidation": 34.777,
+    "side": "LONG",
+    "class": "equity",
+    "as_of": "2026-12-05T11:06:20Z"
+   },
+   "CBRS": {
+    "trap": 101.66,
+    "protection": 80.057,
+    "liquidation": 76.245,
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-05T11:06:20Z"
@@ -101,23 +134,23 @@
   },
   "levels_short": {
    "BTC": {
-    "trap": 46200.0,
-    "protection": 55000.0,
-    "liquidation": 57750.0,
+    "trap": 44760.0,
+    "protection": 53290.0,
+    "liquidation": 55950.0,
     "side": "SHORT",
     "class": "crypto"
    },
    "SOL": {
-    "trap": 61.0,
-    "protection": 72.61904762,
-    "liquidation": 76.25,
+    "trap": 57.8,
+    "protection": 68.81,
+    "liquidation": 72.25,
     "side": "SHORT",
     "class": "crypto"
    },
    "SUI": {
-    "trap": 0.6,
-    "protection": 0.71428571,
-    "liquidation": 0.75,
+    "trap": 0.568,
+    "protection": 0.6762,
+    "liquidation": 0.71,
     "side": "SHORT",
     "class": "crypto"
    },
@@ -129,9 +162,9 @@
     "class": "equity"
    },
    "WIF": {
-    "trap": 0.127,
-    "protection": 0.15119048,
-    "liquidation": 0.15875,
+    "trap": 0.1182,
+    "protection": 0.1407,
+    "liquidation": 0.1477,
     "side": "SHORT",
     "class": "crypto"
    },
@@ -150,16 +183,16 @@
     "class": "crypto"
    },
    "PUMP": {
-    "trap": 0.00238,
-    "protection": 0.00283333,
-    "liquidation": 0.002975,
+    "trap": 0.002304,
+    "protection": 0.002743,
+    "liquidation": 0.00288,
     "side": "SHORT",
     "class": "crypto"
    },
    "NEAR": {
-    "trap": 2.97,
-    "protection": 3.535714,
-    "liquidation": 3.7125,
+    "trap": 2.872,
+    "protection": 3.419,
+    "liquidation": 3.59,
     "side": "SHORT",
     "class": "crypto"
    },
@@ -176,6 +209,13 @@
     "liquidation": 110.25,
     "side": "SHORT",
     "class": "commodity"
+   },
+   "ANT": {
+    "trap": 133.0,
+    "protection": 158.3,
+    "liquidation": 166.2,
+    "side": "SHORT",
+    "class": "equity"
    }
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
@@ -184,8 +224,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-05T12:53:10.033Z",
-   "fetched_at": 1796475649.77444,
+   "update_time": "2026-12-05T14:53:10.030Z",
+   "fetched_at": 1796482849.2154386,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -202,5 +242,5 @@
    }
   }
  },
- "sig": "GxeOLtfVgVbBX4Vx7QOlIczKe-5hz-YqXXiySEenzYhaiwMg3LwIASgq8_zW9hnBC17C2Qbkej_rTg9I0gOzCg"
+ "sig": "c884m8KY2f-C3VCd5LE8rPRBg37ewpBM5TWN5UHr1vFceKgU70DOJQS3RfNcvRjTK8W1hjaZX4wzmUcEjglmAA"
 }
