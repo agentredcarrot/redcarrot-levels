@@ -1,13 +1,13 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-07T07:24:43Z",
+  "as_of": "2026-12-07T09:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
-    "trap": 43406.0,
-    "protection": 34182.0,
-    "liquidation": 32554.0,
+    "trap": 43661.0,
+    "protection": 34383.0,
+    "liquidation": 32746.0,
     "side": "LONG",
     "class": "crypto"
    },
@@ -55,6 +55,22 @@
     "trap": 60.872,
     "protection": 47.937,
     "liquidation": 45.654,
+    "side": "LONG",
+    "class": "crypto",
+    "as_of": "2026-12-07T03:06:19Z"
+   },
+   "WIF": {
+    "trap": 0.1259,
+    "protection": 0.09915,
+    "liquidation": 0.09443,
+    "side": "LONG",
+    "class": "crypto",
+    "as_of": "2026-12-07T03:06:19Z"
+   },
+   "ZEC": {
+    "trap": 796.55,
+    "protection": 627.28,
+    "liquidation": 597.41,
     "side": "LONG",
     "class": "crypto",
     "as_of": "2026-12-07T03:06:19Z"
@@ -198,27 +214,6 @@
    }
   },
   "levels_short": {
-   "BTC": {
-    "trap": 47000.0,
-    "protection": 55952.0,
-    "liquidation": 58750.0,
-    "side": "SHORT",
-    "class": "crypto"
-   },
-   "SOL": {
-    "trap": 62.2,
-    "protection": 74.05,
-    "liquidation": 77.75,
-    "side": "SHORT",
-    "class": "crypto"
-   },
-   "SUI": {
-    "trap": 0.597,
-    "protection": 0.7107,
-    "liquidation": 0.7463,
-    "side": "SHORT",
-    "class": "crypto"
-   },
    "WIF": {
     "trap": 0.13,
     "protection": 0.15476,
@@ -282,8 +277,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-07T06:53:10.019Z",
-   "fetched_at": 1796626849.5268557,
+   "update_time": "2026-12-07T08:53:10.022Z",
+   "fetched_at": 1796634049.5209086,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -300,5 +295,5 @@
    }
   }
  },
- "sig": "8qUvWWqvZTTN9xqKFoW06DX9i4ZDl_USEqyqlXRS1sZ0QyTxaHmdw6JQHt0Ro_Sn1n50ZvgyYrNIhHyXdNIwDA"
+ "sig": "u510czc8xUO-NiiG_bVhDmhPQ0FzMV1B-x2R9oJDe-1H5G4Vg3PKm_-2JYE94bK8cdhSWLfwwlBJJjQcw7mvBw"
 }
