@@ -1,13 +1,13 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-07T03:24:43Z",
+  "as_of": "2026-12-07T05:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
     "trap": 46581.29,
-    "protection": 36682.77,
-    "liquidation": 34935.97,
+    "protection": 36683.0,
+    "liquidation": 34936.0,
     "side": "LONG",
     "class": "crypto"
    },
@@ -67,29 +67,6 @@
     "class": "crypto",
     "as_of": "2026-12-07T03:06:19Z"
    },
-   "ZEC": {
-    "trap": 796.55,
-    "protection": 627.28,
-    "liquidation": 597.41,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-07T03:06:19Z"
-   },
-   "SNDK": {
-    "trap": 99.913,
-    "protection": 78.682,
-    "liquidation": 74.935,
-    "side": "LONG",
-    "class": "equity"
-   },
-   "MRVL": {
-    "trap": 148.84,
-    "protection": 117.21,
-    "liquidation": 111.63,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-07T03:06:19Z"
-   },
    "SAMSUNGUSD": {
     "trap": 141.58,
     "protection": 111.5,
@@ -107,12 +84,11 @@
     "as_of": "2026-12-07T03:06:19Z"
    },
    "ETH": {
-    "trap": 1452.87,
-    "protection": 1144.13,
-    "liquidation": 1089.65,
+    "trap": 1424.4,
+    "protection": 1093.0,
+    "liquidation": 1082.5301985651176,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-07T03:06:19Z"
+    "class": "crypto"
    },
    "DOGE": {
     "trap": 0.0492,
@@ -132,8 +108,8 @@
    },
    "HOOD": {
     "trap": 67.9872,
-    "protection": 53.5399,
-    "liquidation": 50.9904,
+    "protection": 53.54,
+    "liquidation": 50.99,
     "side": "LONG",
     "class": "equity"
    },
@@ -147,8 +123,8 @@
    },
    "PUMP": {
     "trap": 0.00238,
-    "protection": 0.00188,
-    "liquidation": 0.00179,
+    "protection": 0.0019,
+    "liquidation": 0.0018,
     "side": "LONG",
     "class": "crypto"
    },
@@ -192,11 +168,12 @@
     "as_of": "2026-12-07T03:06:19Z"
    },
    "AAVE": {
-    "trap": 86.588,
-    "protection": 68.188,
-    "liquidation": 64.941,
+    "trap": 82.3928,
+    "protection": 64.8843,
+    "liquidation": 61.7946,
     "side": "LONG",
-    "class": "crypto"
+    "class": "crypto",
+    "as_of": "2026-12-06T19:07:36Z"
    },
    "VVV": {
     "trap": 23.457,
@@ -207,19 +184,11 @@
     "as_of": "2026-12-07T03:06:19Z"
    },
    "XAG": {
-    "trap": 45.7565,
-    "protection": 36.03,
-    "liquidation": 34.32,
+    "trap": 43.15,
+    "protection": 33.98,
+    "liquidation": 32.36,
     "side": "LONG",
     "class": "commodity"
-   },
-   "NBIS": {
-    "trap": 100.29,
-    "protection": 78.979,
-    "liquidation": 75.218,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-07T03:06:19Z"
    },
    "GOOGL": {
     "trap": 282.84,
@@ -229,34 +198,10 @@
     "class": "equity",
     "as_of": "2026-12-07T03:06:19Z"
    },
-   "CRWV": {
-    "trap": 47.049,
-    "protection": 37.051,
-    "liquidation": 35.287,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-07T03:06:19Z"
-   },
-   "CBRS": {
-    "trap": 105.38,
-    "protection": 82.987,
-    "liquidation": 79.035,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-07T03:06:19Z"
-   },
    "MSFT": {
     "trap": 443.44,
     "protection": 349.21,
     "liquidation": 332.58,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-07T03:06:19Z"
-   },
-   "SKHY": {
-    "trap": 129.09,
-    "protection": 101.66,
-    "liquidation": 96.817,
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-07T03:06:19Z"
@@ -348,8 +293,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-07T02:53:10.025Z",
-   "fetched_at": 1796612449.1236248,
+   "update_time": "2026-12-07T04:53:10.033Z",
+   "fetched_at": 1796619648.5834537,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -366,5 +311,5 @@
    }
   }
  },
- "sig": "DUre-qvUo6kW0Z5E0pCmwkrHQYcav66Us5rE_foIx_ke9GJMI7fbIAUz258jnNroPkzI1cyv8aRqiXjpC9tnDQ"
+ "sig": "GXt8HSJydP-G_u_v-8IjTtGH2RiwOKsSHrcbiOJLjJn-E2p47voy5qfBrbjgOrR7NqtOrpAi1y7QxlmTgF3mDg"
 }
