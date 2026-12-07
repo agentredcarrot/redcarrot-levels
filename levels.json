@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-07T19:24:43Z",
+  "as_of": "2026-12-07T21:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -346,8 +346,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-07T18:53:10.023Z",
-   "fetched_at": 1796670049.0310874,
+   "update_time": "2026-12-07T20:53:10.026Z",
+   "fetched_at": 1796677255.5649245,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -364,5 +364,5 @@
    }
   }
  },
- "sig": "u1pvRnoY9E8DFX5wIYgvatQ22P7qM6uyyTaQkvrtTKBfBvacVHvyFRfEjatfUWLDUWa5iVIJd5shOKUggcoeAQ"
+ "sig": "GtSpuCfJcoBIXoC_Zh1zokHPYk6pjHE9x5oRUvdRurV418GbVzioPTasKffi_vI2OqCSewMuI-vhV5ujJ6OjDw"
 }
