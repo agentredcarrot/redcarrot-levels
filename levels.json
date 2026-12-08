@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-07T23:24:43Z",
+  "as_of": "2026-12-08T01:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -156,14 +156,6 @@
     "class": "crypto",
     "as_of": "2026-12-07T19:07:39Z"
    },
-   "PENGU": {
-    "trap": 0.003379,
-    "protection": 0.002661,
-    "liquidation": 0.0025343,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-07T19:07:39Z"
-   },
    "BNB": {
     "trap": 444.22,
     "protection": 349.82,
@@ -254,6 +246,13 @@
    }
   },
   "levels_short": {
+   "BTC": {
+    "trap": 47000.0,
+    "protection": 55952.0,
+    "liquidation": 58750.0,
+    "side": "SHORT",
+    "class": "crypto"
+   },
    "SOL": {
     "trap": 62.2,
     "protection": 74.05,
@@ -338,8 +337,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-07T22:53:10.028Z",
-   "fetched_at": 1796684448.4801943,
+   "update_time": "2026-12-08T00:53:10.073Z",
+   "fetched_at": 1796691648.6088834,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -356,5 +355,5 @@
    }
   }
  },
- "sig": "ZLq6i6zu3Hamn1skZJX3XlU_wId3R4GWpsbBOmazbDPHyg_G4K9Y0y6PaoP2vfo2_QYnCudFvZheQyJDSrBHAA"
+ "sig": "UzZHETidhaxZf3GiDg3t3URNEwx9Wa01zvQwAGIcYmWCokp5v6eOYdhPQ1jSrCPUDExZFAHADoq78FzkA4RzAA"
 }
