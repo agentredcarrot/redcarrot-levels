@@ -1,37 +1,13 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-08T15:24:44Z",
+  "as_of": "2026-12-08T17:24:43Z",
   "interval_hours": 12,
   "levels": {
    "TSLA": {
     "trap": 355.915,
     "protection": 280.283,
     "liquidation": 266.936,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-08T11:06:20Z"
-   },
-   "NVDA": {
-    "trap": 130.848,
-    "protection": 103.043,
-    "liquidation": 98.1359,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-08T11:06:20Z"
-   },
-   "HYPE": {
-    "trap": 58.492,
-    "protection": 46.0625,
-    "liquidation": 43.869,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-08T11:06:20Z"
-   },
-   "SAMSUNGUSD": {
-    "trap": 138.724,
-    "protection": 109.246,
-    "liquidation": 104.043,
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-08T11:06:20Z"
@@ -43,13 +19,6 @@
     "side": "LONG",
     "class": "commodity",
     "as_of": "2026-12-08T11:06:20Z"
-   },
-   "AAVE": {
-    "trap": 89.9576,
-    "protection": 70.84,
-    "liquidation": 67.47,
-    "side": "LONG",
-    "class": "crypto"
    },
    "XAG": {
     "trap": 44.9741,
@@ -63,6 +32,14 @@
     "trap": 284.818,
     "protection": 224.294,
     "liquidation": 213.613,
+    "side": "LONG",
+    "class": "equity",
+    "as_of": "2026-12-08T11:06:20Z"
+   },
+   "CBRS": {
+    "trap": 98.0912,
+    "protection": 77.2468,
+    "liquidation": 73.5684,
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-08T11:06:20Z"
@@ -176,8 +153,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-08T14:53:10.017Z",
-   "fetched_at": 1796742049.4266212,
+   "update_time": "2026-12-08T16:53:10.564Z",
+   "fetched_at": 1796749249.5921981,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -194,5 +171,5 @@
    }
   }
  },
- "sig": "jIGumr7DR8-AFMHtHenoP292mgLz2VEQ_ri8yjOU9lYGRVJvEvZj6CSh9d04npkdTxJGcAB5B-1tuNOh87_qBg"
+ "sig": "VaoJ-2c9pZrgBexoOM3ogHWP3l2Ny6-Aw5Zg1JhUIziZMILL_7hEby4-Ou6tKeV7DDsj0tNKnZhpjNcf-D6yAw"
 }
