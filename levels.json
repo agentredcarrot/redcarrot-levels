@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-10T01:24:44Z",
+  "as_of": "2026-12-10T03:24:44Z",
   "interval_hours": 12,
   "levels": {
    "SOL": {
@@ -302,8 +302,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-10T01:23:10.030Z",
-   "fetched_at": 1796865884.3302646,
+   "update_time": "2026-12-10T03:23:10.032Z",
+   "fetched_at": 1796873084.3051023,
    "via": "feed_fetch",
    "band_source": "resolved_from_value",
    "long": {
@@ -320,5 +320,5 @@
    }
   }
  },
- "sig": "E3GTaL-VNVCpJfBj0G9hRqXv2mPfNNSvtuYWHnhqI15QV8HhNDmDs5chrBT2vHBMOMfBFkdPwOHCH3IvCo6IAA"
+ "sig": "4qssC5S0pi79eGUqlCs8HGY6qY9K7iRVb1o6jmpcxxQTYpuaKtXmGmLHTUJAaYruJU6Z5jX6NXNo_3fFDQd4Bw"
 }
