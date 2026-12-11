@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-11T13:24:45Z",
+  "as_of": "2026-12-11T15:24:44Z",
   "interval_hours": 12,
   "levels": {
    "HYPE": {
@@ -118,8 +118,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-11T13:23:10.042Z",
-   "fetched_at": 1796995485.3456163,
+   "update_time": "2026-12-11T15:23:10.030Z",
+   "fetched_at": 1797002684.6961088,
    "via": "feed_fetch",
    "band_source": "resolved_from_value",
    "long": {
@@ -136,5 +136,5 @@
    }
   }
  },
- "sig": "QMhAq-ibW34eYwnanN0r6G5Dw242Lj1yyEZbrdSmeoBVXUhG5sRkvpoZaYpWQh91I9ru6UJh4O2Q4g97gaBHAQ"
+ "sig": "zcSZchoF0WGRMhfIPcGsPc59j2Zg2TMYQ_NUYwPmyHYUsD0dgUmlK9id6npJ09RIsD-qJVkhPZxHW4nR9B_DDA"
 }
