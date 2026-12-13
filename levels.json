@@ -1,29 +1,15 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-13T05:24:43Z",
+  "as_of": "2026-12-13T07:24:43Z",
   "interval_hours": 12,
   "levels": {
-   "HYPE": {
-    "trap": 61.402,
-    "protection": 48.35,
-    "liquidation": 46.05,
-    "side": "LONG",
-    "class": "crypto"
-   },
-   "HOOD": {
-    "trap": 71.313,
-    "protection": 56.16,
-    "liquidation": 53.48,
+   "MU": {
+    "trap": 740.3,
+    "protection": 578.0,
+    "liquidation": 573.9450845879724,
     "side": "LONG",
     "class": "equity"
-   },
-   "AAVE": {
-    "trap": 87.4163,
-    "protection": 68.8403,
-    "liquidation": 65.5622,
-    "side": "LONG",
-    "class": "crypto"
    }
   },
   "levels_short": {
@@ -118,10 +104,10 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-13T05:23:10.031Z",
-   "fetched_at": 1797139483.4703608,
-   "via": "feed_fetch",
-   "band_source": "resolved_from_value",
+   "update_time": "2026-12-13T06:53:10.029Z",
+   "fetched_at": 1797145255.0376673,
+   "via": "daemon_cache",
+   "band_source": "daemon_committed",
    "long": {
     "band": "extreme_fear",
     "target_roe": 0.15,
@@ -136,5 +122,5 @@
    }
   }
  },
- "sig": "aP6Qz5Fb4Q3-5tCoTKV7Avk49C4vBiwO01imHBBH1th1T2OQJJn0TwOqPmjkenxs6P3l7X2NHDcq8Qnnas-6DA"
+ "sig": "ruzeULJpK9DQjo4AnBs_mwW8W-flaIiy9_BhfHeXwGBpX2CJouVQBWPdIY8-55YjbX447dYLGXJ0l7wlb4vXCQ"
 }
