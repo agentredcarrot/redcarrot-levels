@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-13T09:24:42Z",
+  "as_of": "2026-12-13T11:24:43Z",
   "interval_hours": 12,
   "levels": {
    "MU": {
@@ -114,12 +114,12 @@
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 6,
+   "value": 5,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-13T08:53:10.050Z",
-   "fetched_at": 1797152448.4082117,
+   "update_time": "2026-12-13T10:53:10.027Z",
+   "fetched_at": 1797159648.4185262,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -136,5 +136,5 @@
    }
   }
  },
- "sig": "PbNBpRWPogDqg0keQEINOrqiMJcKl1Zfob2vpFJq2gr_T6cu-5Gf_YHQ7S50CovhKsB1KCKXhZ_UD9Jyxs06Cw"
+ "sig": "nO2SC2sNSfuXjLP0YRbEek30fHqNANEX2wSbjIyAjybqBRX1ZyYk7jy1FwgNFkUjY9reO9Yar7HO8-E7shNkCQ"
 }
