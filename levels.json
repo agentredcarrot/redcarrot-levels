@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-14T11:24:43Z",
+  "as_of": "2026-12-14T13:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -313,13 +313,6 @@
     "side": "SHORT",
     "class": "equity"
    },
-   "SKHYNIXUSD": {
-    "trap": 899.9,
-    "protection": 1071.3,
-    "liquidation": 1124.9,
-    "side": "SHORT",
-    "class": "equity"
-   },
    "WIF": {
     "trap": 0.13,
     "protection": 0.15476,
@@ -383,8 +376,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-14T10:53:10.024Z",
-   "fetched_at": 1797246048.9476278,
+   "update_time": "2026-12-14T12:53:10.019Z",
+   "fetched_at": 1797253248.4251864,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -401,5 +394,5 @@
    }
   }
  },
- "sig": "IKGNg4qIA5TFRSNBgloKSgaH2088FJ3sGPx5eiuVg_XMDhX4wIe14S-smjUiEmBrdtpneMJJnfMmr8BzwM8BDg"
+ "sig": "yu7q2Q37_QCfMc499dm8xdZ5m9x4rkONTPb8pW8DAwt8MTMHOJbEM7iA4ThudPm-A5e9aV-Eza1jVp0UIaV-Dg"
 }
