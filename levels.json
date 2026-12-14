@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-14T15:24:43Z",
+  "as_of": "2026-12-14T17:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -57,16 +57,7 @@
     "protection": 47.3648,
     "liquidation": 45.1094,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-14T11:04:41Z"
-   },
-   "WIF": {
-    "trap": 0.10992,
-    "protection": 0.08656,
-    "liquidation": 0.08244,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-14T11:04:41Z"
+    "class": "crypto"
    },
    "SNDK": {
     "trap": 83.7841,
@@ -93,9 +84,9 @@
     "as_of": "2026-12-14T11:04:41Z"
    },
    "MU": {
-    "trap": 758.962,
-    "protection": 592.8,
-    "liquidation": 586.9834073436491,
+    "trap": 745.8,
+    "protection": 587.32,
+    "liquidation": 559.35,
     "side": "LONG",
     "class": "equity"
    },
@@ -139,35 +130,12 @@
     "class": "crypto",
     "as_of": "2026-12-14T11:04:41Z"
    },
-   "PUMP": {
-    "trap": 0.00244231,
-    "protection": 0.0019,
-    "liquidation": 0.0018,
-    "side": "LONG",
-    "class": "crypto"
-   },
    "XAU": {
     "trap": 3625.73,
     "protection": 2855.26,
     "liquidation": 2719.3,
     "side": "LONG",
     "class": "commodity",
-    "as_of": "2026-12-14T11:04:41Z"
-   },
-   "NEAR": {
-    "trap": 2.4664,
-    "protection": 1.9423,
-    "liquidation": 1.8498,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-14T11:04:41Z"
-   },
-   "PENGU": {
-    "trap": 0.00316481,
-    "protection": 0.00249228,
-    "liquidation": 0.0023736,
-    "side": "LONG",
-    "class": "crypto",
     "as_of": "2026-12-14T11:04:41Z"
    },
    "BNB": {
@@ -182,22 +150,6 @@
     "trap": 5.6163,
     "protection": 4.4228,
     "liquidation": 4.2122,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-14T11:04:41Z"
-   },
-   "AAVE": {
-    "trap": 88.5013,
-    "protection": 69.6947,
-    "liquidation": 66.3759,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-14T11:04:41Z"
-   },
-   "VVV": {
-    "trap": 22.856,
-    "protection": 17.9991,
-    "liquidation": 17.142,
     "side": "LONG",
     "class": "crypto",
     "as_of": "2026-12-14T11:04:41Z"
@@ -348,12 +300,12 @@
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 6,
+   "value": 5,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-14T14:53:10.023Z",
-   "fetched_at": 1797260448.5989516,
+   "update_time": "2026-12-14T16:53:10.031Z",
+   "fetched_at": 1797267647.714671,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -370,5 +322,5 @@
    }
   }
  },
- "sig": "duFNrn37uewBXW9uFB8lbg8NYA0QYz2hvJ6tIVbn4NfU5Ea55jWZ3QQuYSthkeWF5MDZtTnvpfX98w5BJq7TAw"
+ "sig": "uNpLfA_Ez193V3Oomp4Zua7yTfvQDxnLrJTj0bepDA62V49ToXMO8--FLAq9ZlRh9xeCuthU8d4HpEfceBAfDw"
 }
