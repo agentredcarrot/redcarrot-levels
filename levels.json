@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-15T21:24:43Z",
+  "as_of": "2026-12-15T23:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -44,21 +44,6 @@
     "class": "equity",
     "as_of": "2026-12-15T19:05:29Z"
    },
-   "SKHYNIXUSD": {
-    "trap": 844.03,
-    "protection": 664.67,
-    "liquidation": 633.02,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-15T19:05:29Z"
-   },
-   "HYPE": {
-    "trap": 62.463,
-    "protection": 49.19,
-    "liquidation": 46.85,
-    "side": "LONG",
-    "class": "crypto"
-   },
    "WIF": {
     "trap": 0.096328,
     "protection": 0.075858,
@@ -75,10 +60,10 @@
     "class": "crypto",
     "as_of": "2026-12-15T19:05:29Z"
    },
-   "SNDK": {
-    "trap": 81.927,
-    "protection": 64.518,
-    "liquidation": 61.446,
+   "MRVL": {
+    "trap": 149.63,
+    "protection": 117.83,
+    "liquidation": 112.22,
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-15T19:05:29Z"
@@ -103,14 +88,6 @@
     "trap": 0.044386,
     "protection": 0.034954,
     "liquidation": 0.033289,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-15T19:05:29Z"
-   },
-   "GRAM": {
-    "trap": 0.708358,
-    "protection": 0.557832,
-    "liquidation": 0.531268,
     "side": "LONG",
     "class": "crypto",
     "as_of": "2026-12-15T19:05:29Z"
@@ -192,8 +169,7 @@
     "protection": 17.725,
     "liquidation": 16.881,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-15T19:05:29Z"
+    "class": "crypto"
    },
    "XAG": {
     "trap": 42.474,
@@ -323,6 +299,13 @@
     "side": "SHORT",
     "class": "crypto"
    },
+   "VVV": {
+    "trap": 25.4,
+    "protection": 30.24,
+    "liquidation": 31.75,
+    "side": "SHORT",
+    "class": "crypto"
+   },
    "WTI": {
     "trap": 81.0,
     "protection": 96.43,
@@ -337,8 +320,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-15T20:53:10.033Z",
-   "fetched_at": 1797368448.5261724,
+   "update_time": "2026-12-15T22:53:10.020Z",
+   "fetched_at": 1797375648.2035146,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -355,5 +338,5 @@
    }
   }
  },
- "sig": "kJMHvGOAbQB2dS30qfK5cWtBvgjpqtqy1lprnR9HihW4IwkOMyPDHuvU63oF-2lAsE2pJJwAuLBPdtg6i7KpDA"
+ "sig": "Eq7z9f9MHfN5nJa5ocUA8buLoaQOXCIOqTRkdDp_BzH81fCzKYNI6ZE1Ucx5B6pBnu56CfTdKdl0j5DTY0fUBg"
 }
