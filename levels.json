@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-14T23:24:43Z",
+  "as_of": "2026-12-15T01:24:43Z",
   "interval_hours": 12,
   "levels": {
    "TSLA": {
@@ -11,21 +11,6 @@
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-14T19:06:29Z"
-   },
-   "SKHYNIXUSD": {
-    "trap": 883.29,
-    "protection": 695.59,
-    "liquidation": 662.47,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-14T11:04:41Z"
-   },
-   "HYPE": {
-    "trap": 60.1458,
-    "protection": 47.3648,
-    "liquidation": 45.1094,
-    "side": "LONG",
-    "class": "crypto"
    },
    "SAMSUNGUSD": {
     "trap": 130.24,
@@ -55,6 +40,14 @@
     "trap": 265.315,
     "protection": 208.935,
     "liquidation": 198.986,
+    "side": "LONG",
+    "class": "equity",
+    "as_of": "2026-12-14T19:06:29Z"
+   },
+   "CBRS": {
+    "trap": 102.292,
+    "protection": 80.5549,
+    "liquidation": 76.719,
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-14T19:06:29Z"
@@ -160,8 +153,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-14T22:53:10.017Z",
-   "fetched_at": 1797289248.1270256,
+   "update_time": "2026-12-15T00:53:10.131Z",
+   "fetched_at": 1797296448.1873922,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -178,5 +171,5 @@
    }
   }
  },
- "sig": "5I0hpjIsYZRjXSG6eKBulaOY5dJGWyCjibzZYOaiAxL9j9BqLTuMjrqBk7pkvISm9Yowu5w7pXuLg35S4NQ7Bg"
+ "sig": "V_0kUDkRDHxoWigGXs7v-OANTzQuJtl6BYwCI7P04uwxh5_TSlQGfPxG2CK8vBrdwlzSGcoDSojw6ZQwJOcZDg"
 }
