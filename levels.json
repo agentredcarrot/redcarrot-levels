@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-15T13:24:45Z",
+  "as_of": "2026-12-15T15:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -45,19 +45,11 @@
     "as_of": "2026-12-15T11:05:13Z"
    },
    "HYPE": {
-    "trap": 60.1458,
-    "protection": 47.01,
-    "liquidation": 46.54379121389431,
+    "trap": 59.0057,
+    "protection": 46.467,
+    "liquidation": 44.2543,
     "side": "LONG",
     "class": "crypto"
-   },
-   "WIF": {
-    "trap": 0.101782,
-    "protection": 0.080153,
-    "liquidation": 0.076337,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-15T11:05:13Z"
    },
    "ZEC": {
     "trap": 618.13,
@@ -65,14 +57,6 @@
     "liquidation": 463.6,
     "side": "LONG",
     "class": "crypto",
-    "as_of": "2026-12-15T11:05:13Z"
-   },
-   "SNDK": {
-    "trap": 86.4387,
-    "protection": 68.0705,
-    "liquidation": 64.829,
-    "side": "LONG",
-    "class": "equity",
     "as_of": "2026-12-15T11:05:13Z"
    },
    "MRVL": {
@@ -311,9 +295,9 @@
     "class": "equity"
    },
    "GRAM": {
-    "trap": 0.7875,
-    "protection": 0.9375,
-    "liquidation": 0.9844,
+    "trap": 0.734,
+    "protection": 0.87381,
+    "liquidation": 0.9175,
     "side": "SHORT",
     "class": "crypto"
    },
@@ -352,8 +336,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-15T12:53:10.019Z",
-   "fetched_at": 1797339648.375286,
+   "update_time": "2026-12-15T14:53:10.077Z",
+   "fetched_at": 1797346848.5166647,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -370,5 +354,5 @@
    }
   }
  },
- "sig": "tmY78omRAlZHejUy4pUsVZY-7gYift1qidRdLjn2rFi2BveoIDshMJQ5LNFgctQTux4k0okRyrkebwe4c1FgAA"
+ "sig": "36h16mkAkGT67aXHwByJaTEiWBG0Mn0gqCbvzD572-gGkGPLkhDdjr7dBnm2J5cXYxQlvhObPlK3Nkuc-C96BQ"
 }
