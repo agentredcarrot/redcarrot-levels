@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-17T03:24:43Z",
+  "as_of": "2026-12-17T05:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -54,8 +54,8 @@
    },
    "HYPE": {
     "trap": 65.0258,
-    "protection": 51.2079,
-    "liquidation": 48.7694,
+    "protection": 51.21,
+    "liquidation": 48.77,
     "side": "LONG",
     "class": "crypto"
    },
@@ -101,8 +101,8 @@
    },
    "MU": {
     "trap": 803.228,
-    "protection": 632.542,
-    "liquidation": 602.421,
+    "protection": 632.5,
+    "liquidation": 602.4,
     "side": "LONG",
     "class": "equity"
    },
@@ -148,11 +148,10 @@
    },
    "PUMP": {
     "trap": 0.00245561,
-    "protection": 0.0019338,
-    "liquidation": 0.00184171,
+    "protection": 0.0019,
+    "liquidation": 0.0018,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-17T03:04:57Z"
+    "class": "crypto"
    },
    "XAU": {
     "trap": 3622.92,
@@ -204,8 +203,8 @@
    },
    "VVV": {
     "trap": 24.6943,
-    "protection": 19.4467,
-    "liquidation": 18.5207,
+    "protection": 19.45,
+    "liquidation": 18.52,
     "side": "LONG",
     "class": "crypto"
    },
@@ -243,8 +242,8 @@
    },
    "CBRS": {
     "trap": 127.099,
-    "protection": 100.091,
-    "liquidation": 95.3243,
+    "protection": 100.1,
+    "liquidation": 95.3,
     "side": "LONG",
     "class": "equity"
    },
@@ -316,13 +315,6 @@
     "side": "SHORT",
     "class": "equity"
    },
-   "GRAM": {
-    "trap": 0.75,
-    "protection": 0.8929,
-    "liquidation": 0.9375,
-    "side": "SHORT",
-    "class": "crypto"
-   },
    "NEAR": {
     "trap": 3.05,
     "protection": 3.631,
@@ -351,8 +343,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-17T02:53:10.020Z",
-   "fetched_at": 1797476449.311158,
+   "update_time": "2026-12-17T04:53:10.038Z",
+   "fetched_at": 1797483650.1958184,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -369,5 +361,5 @@
    }
   }
  },
- "sig": "ZpGabggSVGI22CQhCikAmwLQdsURM9WDwwEVnrCwsOSCj7bSn0JRLp56jJEKMEJFDiXY4r6yiJN0iD5qnasdAQ"
+ "sig": "2QBnHfxnw3R5Tb82O25jG35ZvXc2SPGeJBluRy0m90dOFApy9jX9pXSmXuJOqM1LaugYruYxvDOlPOIgkHkRDA"
 }
