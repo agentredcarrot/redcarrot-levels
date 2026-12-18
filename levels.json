@@ -1,25 +1,9 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-17T23:24:43Z",
+  "as_of": "2026-12-18T01:24:43Z",
   "interval_hours": 12,
   "levels": {
-   "BTC": {
-    "trap": 45443.6,
-    "protection": 35786.8,
-    "liquidation": 34082.7,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-17T19:07:39Z"
-   },
-   "SOL": {
-    "trap": 56.9955,
-    "protection": 44.8839,
-    "liquidation": 42.7466,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-17T19:07:39Z"
-   },
    "SUI": {
     "trap": 0.565178,
     "protection": 0.445077,
@@ -51,12 +35,12 @@
     "side": "LONG",
     "class": "equity"
    },
-   "HYPE": {
-    "trap": 63.8387,
-    "protection": 50.273,
-    "liquidation": 47.879,
+   "SKHYNIXUSD": {
+    "trap": 936.517,
+    "protection": 737.507,
+    "liquidation": 702.388,
     "side": "LONG",
-    "class": "crypto",
+    "class": "equity",
     "as_of": "2026-12-17T19:07:39Z"
    },
    "WIF": {
@@ -72,14 +56,6 @@
     "liquidation": 119.3,
     "side": "LONG",
     "class": "equity"
-   },
-   "ETH": {
-    "trap": 1463.58,
-    "protection": 1152.56,
-    "liquidation": 1097.68,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-17T19:07:39Z"
    },
    "GRAM": {
     "trap": 0.757509,
@@ -104,13 +80,6 @@
     "side": "LONG",
     "class": "crypto",
     "as_of": "2026-12-17T19:07:39Z"
-   },
-   "PUMP": {
-    "trap": 0.00250929,
-    "protection": 0.002,
-    "liquidation": 0.0019,
-    "side": "LONG",
-    "class": "crypto"
    },
    "XAU": {
     "trap": 3653.08,
@@ -185,6 +154,14 @@
     "trap": 433.464,
     "protection": 341.353,
     "liquidation": 325.098,
+    "side": "LONG",
+    "class": "equity",
+    "as_of": "2026-12-17T19:07:39Z"
+   },
+   "SKHY": {
+    "trap": 132.482,
+    "protection": 104.33,
+    "liquidation": 99.3615,
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-17T19:07:39Z"
@@ -265,12 +242,12 @@
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 5,
+   "value": 6,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-17T22:53:10.053Z",
-   "fetched_at": 1797548448.5932999,
+   "update_time": "2026-12-18T00:53:10.025Z",
+   "fetched_at": 1797555648.4452634,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -287,5 +264,5 @@
    }
   }
  },
- "sig": "srBJm8y63-rTnwQlqjyQzqj0jZMuaN194NumFyDoNrogYGlPiWubmATBAYFYlyBSuWGabGm97X8vwrj8WXMAAw"
+ "sig": "8acGobfjzxDsTBBl-2I45p6NLyB625RCoZqiWQitS9xYRzKWX7tBNxoxuZ9dukoCCbfUVplO-8CWIk2nl7lsBg"
 }
