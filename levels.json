@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-21T07:24:43Z",
+  "as_of": "2026-12-21T09:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -65,14 +65,6 @@
     "side": "LONG",
     "class": "crypto"
    },
-   "ZEC": {
-    "trap": 649.65,
-    "protection": 511.6,
-    "liquidation": 487.23,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-21T03:06:01Z"
-   },
    "SNDK": {
     "trap": 89.8221,
     "protection": 70.7349,
@@ -113,14 +105,6 @@
     "class": "crypto",
     "as_of": "2026-12-21T03:06:01Z"
    },
-   "GRAM": {
-    "trap": 0.74691,
-    "protection": 0.58819,
-    "liquidation": 0.56018,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-21T03:06:01Z"
-   },
    "ARB": {
     "trap": 0.10699,
     "protection": 0.08425,
@@ -143,22 +127,6 @@
     "liquidation": 2698.17,
     "side": "LONG",
     "class": "commodity",
-    "as_of": "2026-12-21T03:06:01Z"
-   },
-   "NEAR": {
-    "trap": 2.2687,
-    "protection": 1.7866,
-    "liquidation": 1.7015,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-21T03:06:01Z"
-   },
-   "PENGU": {
-    "trap": 0.0032436,
-    "protection": 0.00255434,
-    "liquidation": 0.0024327,
-    "side": "LONG",
-    "class": "crypto",
     "as_of": "2026-12-21T03:06:01Z"
    },
    "AVAX": {
@@ -307,12 +275,12 @@
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 8,
+   "value": 7,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-21T06:53:10.045Z",
-   "fetched_at": 1797836450.1797338,
+   "update_time": "2026-12-21T08:53:10.019Z",
+   "fetched_at": 1797843649.9418516,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -329,5 +297,5 @@
    }
   }
  },
- "sig": "c_CalYTQnlARi9uq2rIG8gM-ghCLO1gcdmjJlDjvrQwj1O3dLLidCBqMWGhqbqySJnhkfE-9HtgnMAnYdoeUDA"
+ "sig": "phO907qCjjyIpNzv0bC7YDDDFJsYE92-V71xdccYsV6jB4zht6Fi0YH89yGGE2_cwp6zP4osPmBT_MMmbp38Cw"
 }
