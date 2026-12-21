@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-21T03:24:43Z",
+  "as_of": "2026-12-21T05:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -178,9 +178,9 @@
     "as_of": "2026-12-21T03:06:01Z"
    },
    "NBIS": {
-    "trap": 103.24,
-    "protection": 81.3,
-    "liquidation": 77.4,
+    "trap": 104.2,
+    "protection": 82.0,
+    "liquidation": 78.1,
     "side": "LONG",
     "class": "equity"
    },
@@ -311,8 +311,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-21T02:53:10.021Z",
-   "fetched_at": 1797822051.6826699,
+   "update_time": "2026-12-21T04:53:10.027Z",
+   "fetched_at": 1797829250.6377926,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -329,5 +329,5 @@
    }
   }
  },
- "sig": "V-9EVUEB0tHAj3N-5EnzINSKcKlLcBcvJiJxOLQBTIC2nhn3_u8AEs9p1PCq2TxcDOKIF8oUpnr2WPd8FdzeCQ"
+ "sig": "Hm_JgPzGVh9_f5iFbBUjvYlzLdtgoHR07GxjBTKk1IRAy3g_MIrXiMC45KwuNgvnM1hdTVdWEj5fzoWACHC-Aw"
 }
