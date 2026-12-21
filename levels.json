@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-21T15:24:43Z",
+  "as_of": "2026-12-21T17:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -43,14 +43,6 @@
     "side": "LONG",
     "class": "crypto"
    },
-   "ZEC": {
-    "trap": 637.41,
-    "protection": 501.96,
-    "liquidation": 478.06,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-21T11:07:13Z"
-   },
    "SAMSUNGUSD": {
     "trap": 124.3,
     "protection": 97.884,
@@ -67,14 +59,6 @@
     "class": "crypto",
     "as_of": "2026-12-21T11:07:13Z"
    },
-   "ARB": {
-    "trap": 0.10471,
-    "protection": 0.08246,
-    "liquidation": 0.078533,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-21T11:07:13Z"
-   },
    "XAU": {
     "trap": 3590.4,
     "protection": 2827.4,
@@ -83,20 +67,20 @@
     "class": "commodity",
     "as_of": "2026-12-21T11:07:13Z"
    },
-   "NEAR": {
-    "trap": 2.2153,
-    "protection": 1.7446,
-    "liquidation": 1.6615,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-21T11:07:13Z"
-   },
    "AVAX": {
     "trap": 5.7142,
     "protection": 4.5,
     "liquidation": 4.2857,
     "side": "LONG",
     "class": "crypto",
+    "as_of": "2026-12-21T11:07:13Z"
+   },
+   "XAG": {
+    "trap": 42.108,
+    "protection": 33.16,
+    "liquidation": 31.581,
+    "side": "LONG",
+    "class": "commodity",
     "as_of": "2026-12-21T11:07:13Z"
    },
    "GOOGL": {
@@ -195,8 +179,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-21T14:53:10.025Z",
-   "fetched_at": 1797865250.091744,
+   "update_time": "2026-12-21T16:53:10.033Z",
+   "fetched_at": 1797872449.8505776,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -213,5 +197,5 @@
    }
   }
  },
- "sig": "W3GyxGlcps_to0M8GK4jd0I0HIxTXVUbppL8qOuH11vWfgYCRgrF4aDSuo61KPLDxigH1LYqElLhRdL1Eue-Dg"
+ "sig": "LoI5GaLaBnnpxGO3C6hx017qrZHQDo4TMXsBMFocJiEtQQU-Wld-RfKHnDMlAzn9vdcgdc3naZFnnEbU07wHCg"
 }
