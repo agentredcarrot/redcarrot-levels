@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-21T19:24:43Z",
+  "as_of": "2026-12-21T21:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -52,14 +52,6 @@
     "class": "equity",
     "as_of": "2026-12-21T19:16:52Z"
    },
-   "SKHYNIXUSD": {
-    "trap": 906.19,
-    "protection": 713.63,
-    "liquidation": 679.65,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-20T19:05:53Z"
-   },
    "HYPE": {
     "trap": 62.18,
     "protection": 48.97,
@@ -90,14 +82,6 @@
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-21T19:16:52Z"
-   },
-   "SAMSUNGUSD": {
-    "trap": 124.3,
-    "protection": 97.884,
-    "liquidation": 93.223,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-20T19:05:53Z"
    },
    "MU": {
     "trap": 780.33,
@@ -315,8 +299,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-21T18:53:10.072Z",
-   "fetched_at": 1797879649.7251778,
+   "update_time": "2026-12-21T20:53:10.027Z",
+   "fetched_at": 1797886850.0034654,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -333,5 +317,5 @@
    }
   }
  },
- "sig": "AyC0eHr0CqzSMgUdfN8U68OweFhqFLg_Nu3DKg9U4elpsR0CxcaL6srAVHFIr1w20ehWHoMcKEb9XlCEuLuNAg"
+ "sig": "b5s9-ze-YtBXvBDK8lsvwV_YMaprqrxr51RAK0irfKwOR7pae3BwJMBqufc_2-dIbFEBTgX5byEn22b9zJPtBg"
 }
