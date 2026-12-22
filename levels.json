@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-22T15:24:44Z",
+  "as_of": "2026-12-22T17:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -16,14 +16,6 @@
     "trap": 56.97,
     "protection": 44.864,
     "liquidation": 42.728,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-22T11:15:45Z"
-   },
-   "SUI": {
-    "trap": 0.55323,
-    "protection": 0.43567,
-    "liquidation": 0.41492,
     "side": "LONG",
     "class": "crypto",
     "as_of": "2026-12-22T11:15:45Z"
@@ -61,9 +53,9 @@
     "as_of": "2026-12-22T11:15:45Z"
    },
    "WIF": {
-    "trap": 0.103,
-    "protection": 0.0811,
-    "liquidation": 0.0773,
+    "trap": 0.0959,
+    "protection": 0.0756,
+    "liquidation": 0.072,
     "side": "LONG",
     "class": "crypto"
    },
@@ -122,9 +114,9 @@
     "as_of": "2026-12-22T11:15:45Z"
    },
    "AAVE": {
-    "trap": 89.67,
-    "protection": 70.62,
-    "liquidation": 67.26,
+    "trap": 86.22,
+    "protection": 67.9,
+    "liquidation": 64.67,
     "side": "LONG",
     "class": "crypto"
    },
@@ -141,14 +133,6 @@
     "liquidation": 30.416,
     "side": "LONG",
     "class": "commodity",
-    "as_of": "2026-12-22T11:15:45Z"
-   },
-   "NBIS": {
-    "trap": 94.658,
-    "protection": 74.544,
-    "liquidation": 70.994,
-    "side": "LONG",
-    "class": "equity",
     "as_of": "2026-12-22T11:15:45Z"
    },
    "GOOGL": {
@@ -263,6 +247,13 @@
     "side": "SHORT",
     "class": "crypto"
    },
+   "WTI": {
+    "trap": 84.0,
+    "protection": 100.0,
+    "liquidation": 105.0,
+    "side": "SHORT",
+    "class": "commodity"
+   },
    "ANT": {
     "trap": 152.5,
     "protection": 181.547619,
@@ -277,8 +268,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-22T14:53:10.023Z",
-   "fetched_at": 1797951651.502652,
+   "update_time": "2026-12-22T16:53:10.459Z",
+   "fetched_at": 1797958850.021122,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -295,5 +286,5 @@
    }
   }
  },
- "sig": "mHAQz9ndIOmT0ZN4pR-px6zeVy9FSeklAXK7WJIZ698asDlNdQlhsDvPgjxYI2QnHmlTjyRdGlTkl6Bg4MIXCw"
+ "sig": "Z1jVOJd0HS9DRHC5JBFYzvnUHfMC2ggSH1u9INQtJno-GG1Gw8_lQn0X2eT9jF7R5fWZyt_4np8kv1RC9O3EAw"
 }
