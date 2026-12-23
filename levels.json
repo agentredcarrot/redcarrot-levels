@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-23T03:24:43Z",
+  "as_of": "2026-12-23T05:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -14,8 +14,8 @@
    },
    "SOL": {
     "trap": 58.114,
-    "protection": 45.765,
-    "liquidation": 43.586,
+    "protection": 45.76,
+    "liquidation": 43.59,
     "side": "LONG",
     "class": "crypto"
    },
@@ -61,25 +61,17 @@
    },
    "HYPE": {
     "trap": 65.11,
-    "protection": 51.274,
-    "liquidation": 48.832,
+    "protection": 51.27,
+    "liquidation": 48.83,
     "side": "LONG",
     "class": "crypto"
    },
    "WIF": {
-    "trap": 0.10526,
-    "protection": 0.082894,
-    "liquidation": 0.078947,
+    "trap": 0.1031,
+    "protection": 0.0812,
+    "liquidation": 0.0773,
     "side": "LONG",
     "class": "crypto"
-   },
-   "ZEC": {
-    "trap": 724.53,
-    "protection": 570.56,
-    "liquidation": 543.39,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-23T03:09:50Z"
    },
    "SNDK": {
     "trap": 84.36,
@@ -115,15 +107,15 @@
    },
    "ETH": {
     "trap": 1504.79,
-    "protection": 1185.02,
-    "liquidation": 1128.59,
+    "protection": 1185.0,
+    "liquidation": 1129.0,
     "side": "LONG",
     "class": "crypto"
    },
    "DOGE": {
-    "trap": 0.048994,
-    "protection": 0.038583,
-    "liquidation": 0.036745,
+    "trap": 0.0467,
+    "protection": 0.0368,
+    "liquidation": 0.035,
     "side": "LONG",
     "class": "crypto"
    },
@@ -136,9 +128,9 @@
     "as_of": "2026-12-23T03:09:50Z"
    },
    "HOOD": {
-    "trap": 75.19,
-    "protection": 59.212,
-    "liquidation": 56.393,
+    "trap": 72.84,
+    "protection": 57.36,
+    "liquidation": 54.63,
     "side": "LONG",
     "class": "equity"
    },
@@ -369,8 +361,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-23T02:53:10.020Z",
-   "fetched_at": 1797994850.4077523,
+   "update_time": "2026-12-23T04:53:10.019Z",
+   "fetched_at": 1798002049.1659398,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -387,5 +379,5 @@
    }
   }
  },
- "sig": "E3qgNowx_aVVFOzcgA3lNb9QTTLZyPe5uiW0afS5b4OiFMg4tjFCSSA5zN5MZFqBOdBPhpbAQLQs1HcibNV9AQ"
+ "sig": "7-ujTUlyWuy3NcrbGY_VxS6a2CSh-kLGtc2fj0SctHQ-OLOuK_E35jhluX3vKDQfovIj3ea2lqi9lNH_7AKnBg"
 }
