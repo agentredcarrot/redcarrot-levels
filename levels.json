@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-23T07:24:43Z",
+  "as_of": "2026-12-23T09:24:44Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -158,6 +158,14 @@
     "class": "commodity",
     "as_of": "2026-12-23T03:09:50Z"
    },
+   "NEAR": {
+    "trap": 2.1416,
+    "protection": 1.6865,
+    "liquidation": 1.6062,
+    "side": "LONG",
+    "class": "crypto",
+    "as_of": "2026-12-23T03:09:50Z"
+   },
    "PENGU": {
     "trap": 0.0030978,
     "protection": 0.0024395,
@@ -276,13 +284,6 @@
     "side": "SHORT",
     "class": "crypto"
    },
-   "NVDA": {
-    "trap": 134.0,
-    "protection": 159.52,
-    "liquidation": 167.5,
-    "side": "SHORT",
-    "class": "equity"
-   },
    "SKHYNIXUSD": {
     "trap": 899.9,
     "protection": 1071.3,
@@ -353,8 +354,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-23T06:53:10.025Z",
-   "fetched_at": 1798009254.4479988,
+   "update_time": "2026-12-23T08:53:10.038Z",
+   "fetched_at": 1798016456.6256611,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -371,5 +372,5 @@
    }
   }
  },
- "sig": "KQH_dlAkXXkqL-4ctJCtcC2cd5GDj-2Wf62iRI_Beyg6EhKbpsYXYtsZDz7fnilL938dcGQxderbuku7SbJnCg"
+ "sig": "1js3T3rEnhHyQNZwLUjGYw3mc3LBUgkxE0NfUjpJylbVfP6nIe_vqnkQud2aRA8nrDIuMO_YCgUVYMDDLLuSDw"
 }
