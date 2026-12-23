@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-23T19:24:43Z",
+  "as_of": "2026-12-23T21:24:44Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -44,13 +44,6 @@
     "class": "equity",
     "as_of": "2026-12-23T19:05:14Z"
    },
-   "SPCX": {
-    "trap": 154.73,
-    "protection": 121.85,
-    "liquidation": 116.05,
-    "side": "LONG",
-    "class": "equity"
-   },
    "SKHYNIXUSD": {
     "trap": 876.11,
     "protection": 689.94,
@@ -61,7 +54,7 @@
    },
    "HYPE": {
     "trap": 67.4,
-    "protection": 53.078,
+    "protection": 53.08,
     "liquidation": 50.55,
     "side": "LONG",
     "class": "crypto"
@@ -199,9 +192,9 @@
     "class": "crypto"
    },
    "VVV": {
-    "trap": 28.25,
-    "protection": 22.25,
-    "liquidation": 21.19,
+    "trap": 28.73,
+    "protection": 22.62,
+    "liquidation": 21.54,
     "side": "LONG",
     "class": "crypto"
    },
@@ -238,8 +231,8 @@
    },
    "CBRS": {
     "trap": 128.12,
-    "protection": 100.89,
-    "liquidation": 96.09,
+    "protection": 100.9,
+    "liquidation": 96.1,
     "side": "LONG",
     "class": "equity"
    },
@@ -277,13 +270,6 @@
    }
   },
   "levels_short": {
-   "BTC": {
-    "trap": 47000.0,
-    "protection": 55952.0,
-    "liquidation": 58750.0,
-    "side": "SHORT",
-    "class": "crypto"
-   },
    "SOL": {
     "trap": 62.2,
     "protection": 74.05,
@@ -311,13 +297,6 @@
     "liquidation": 0.1625,
     "side": "SHORT",
     "class": "crypto"
-   },
-   "MRVL": {
-    "trap": 164.0,
-    "protection": 195.24,
-    "liquidation": 205.0,
-    "side": "SHORT",
-    "class": "equity"
    },
    "GRAM": {
     "trap": 0.762,
@@ -354,8 +333,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-23T18:53:10.027Z",
-   "fetched_at": 1798052449.9133897,
+   "update_time": "2026-12-23T20:53:10.027Z",
+   "fetched_at": 1798059649.342863,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -372,5 +351,5 @@
    }
   }
  },
- "sig": "jOC5baWVXZ14v6H8sc3oGERyberDRv_L3E4nVkjlWQBPBFyHRqw-rXZCNcy49jmXRHYzwBQOdN8MVcnbrYzwDg"
+ "sig": "I7zk9iBqnJB-W-KpNKdJVfyfbtDh3q9JtqcnrerS4ZB9HTrH6C2G6dK1PzEezJF1H77iibNPs8_nutE02D5sCg"
 }
