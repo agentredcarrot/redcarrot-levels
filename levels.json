@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-24T13:24:43Z",
+  "as_of": "2026-12-24T15:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -94,9 +94,9 @@
     "class": "equity"
    },
    "ETH": {
-    "trap": 1511.0,
-    "protection": 1190.0,
-    "liquidation": 1133.0,
+    "trap": 1446.0,
+    "protection": 1139.0,
+    "liquidation": 1085.0,
     "side": "LONG",
     "class": "crypto"
    },
@@ -176,9 +176,9 @@
     "class": "crypto"
    },
    "VVV": {
-    "trap": 30.6,
-    "protection": 24.09,
-    "liquidation": 22.95,
+    "trap": 30.28,
+    "protection": 23.85,
+    "liquidation": 22.71,
     "side": "LONG",
     "class": "crypto"
    },
@@ -212,13 +212,6 @@
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-24T11:07:23Z"
-   },
-   "CBRS": {
-    "trap": 128.12,
-    "protection": 100.9,
-    "liquidation": 96.1,
-    "side": "LONG",
-    "class": "equity"
    },
    "MSFT": {
     "trap": 457.188,
@@ -295,6 +288,13 @@
     "side": "SHORT",
     "class": "crypto"
    },
+   "PUMP": {
+    "trap": 0.0032,
+    "protection": 0.0038095238,
+    "liquidation": 0.004,
+    "side": "SHORT",
+    "class": "crypto"
+   },
    "NEAR": {
     "trap": 3.05,
     "protection": 3.631,
@@ -317,21 +317,21 @@
     "class": "commodity"
    },
    "ANT": {
-    "trap": 156.0,
-    "protection": 185.71428571,
-    "liquidation": 195.0,
+    "trap": 165.0,
+    "protection": 196.4285714286,
+    "liquidation": 206.25,
     "side": "SHORT",
     "class": "equity"
    }
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 10,
+   "value": 11,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-24T12:53:10.143Z",
-   "fetched_at": 1798117248.5845041,
+   "update_time": "2026-12-24T14:53:10.019Z",
+   "fetched_at": 1798124448.1392388,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -348,5 +348,5 @@
    }
   }
  },
- "sig": "PFbBrxAlVCAkKSgvvoK9E5iFvYzi1dHSyblc6Ez-FBB3Ib5Vyfy0gKSV70qhbH8fK7pjfMuXzQgmZTnu9R4nDw"
+ "sig": "CwP8BeDMiEs2wnKEnQZpe9tEKSW3G9SiQ0DI1oCMhOqoac2jWjeotb9y6zKTYc_0RNdGQU89LfyiMcbtPsDdDQ"
 }
