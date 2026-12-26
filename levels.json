@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-26T07:24:44Z",
+  "as_of": "2026-12-26T09:24:44Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -64,14 +64,6 @@
     "liquidation": 51.0562,
     "side": "LONG",
     "class": "crypto"
-   },
-   "WIF": {
-    "trap": 0.11275,
-    "protection": 0.08879,
-    "liquidation": 0.08456,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-26T03:06:28Z"
    },
    "ZEC": {
     "trap": 791.2,
@@ -142,22 +134,6 @@
     "side": "LONG",
     "class": "equity"
    },
-   "ARB": {
-    "trap": 0.10605,
-    "protection": 0.08351,
-    "liquidation": 0.07954,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-26T03:06:28Z"
-   },
-   "PUMP": {
-    "trap": 0.0031013,
-    "protection": 0.0024423,
-    "liquidation": 0.002326,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-26T03:06:28Z"
-   },
    "XAU": {
     "trap": 3587.3,
     "protection": 2825.0,
@@ -174,25 +150,17 @@
     "class": "crypto",
     "as_of": "2026-12-26T03:06:28Z"
    },
-   "PENGU": {
-    "trap": 0.0032786,
-    "protection": 0.0025819,
-    "liquidation": 0.002459,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-26T03:06:28Z"
-   },
    "AAVE": {
-    "trap": 88.69,
-    "protection": 69.84,
-    "liquidation": 66.52,
+    "trap": 92.8,
+    "protection": 73.08,
+    "liquidation": 69.6,
     "side": "LONG",
     "class": "crypto"
    },
    "VVV": {
-    "trap": 29.48,
-    "protection": 23.21,
-    "liquidation": 22.11,
+    "trap": 29.46,
+    "protection": 23.2,
+    "liquidation": 22.09,
     "side": "LONG",
     "class": "crypto"
    },
@@ -343,8 +311,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-26T06:53:10.017Z",
-   "fetched_at": 1798268451.597726,
+   "update_time": "2026-12-26T08:53:10.018Z",
+   "fetched_at": 1798275651.0866065,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -361,5 +329,5 @@
    }
   }
  },
- "sig": "uQTzYnvAXo3V4GPMQi2f3laaKPS84nHBMAPAaehjF9unOTpsFNq_1n4XSwJ-Og9_h6uv6cUEmcXyz2sgybaBCg"
+ "sig": "N9BlJ6AmEwea60Lq2IgppOURx6QceV72au9FMzHiB_W5PJc2WrdhWnlTMLJw5s-IqQmDvB0hcapNL5XLDJf8Ag"
 }
