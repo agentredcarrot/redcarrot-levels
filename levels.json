@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-26T03:24:44Z",
+  "as_of": "2026-12-26T05:24:44Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -121,9 +121,9 @@
     "as_of": "2026-12-26T03:06:28Z"
    },
    "DOGE": {
-    "trap": 0.04893,
-    "protection": 0.03853,
-    "liquidation": 0.0367,
+    "trap": 0.0467,
+    "protection": 0.0368,
+    "liquidation": 0.035,
     "side": "LONG",
     "class": "crypto"
    },
@@ -136,9 +136,9 @@
     "as_of": "2026-12-26T03:06:28Z"
    },
    "HOOD": {
-    "trap": 75.024,
-    "protection": 59.081,
-    "liquidation": 56.268,
+    "trap": 72.84,
+    "protection": 57.36,
+    "liquidation": 54.63,
     "side": "LONG",
     "class": "equity"
    },
@@ -182,24 +182,17 @@
     "class": "crypto",
     "as_of": "2026-12-26T03:06:28Z"
    },
-   "AVAX": {
-    "trap": 5.767,
-    "protection": 4.542,
-    "liquidation": 4.325,
-    "side": "LONG",
-    "class": "crypto"
-   },
    "AAVE": {
-    "trap": 92.956,
-    "protection": 73.203,
-    "liquidation": 69.717,
+    "trap": 88.69,
+    "protection": 69.84,
+    "liquidation": 66.52,
     "side": "LONG",
     "class": "crypto"
    },
    "VVV": {
-    "trap": 32.019,
-    "protection": 25.215,
-    "liquidation": 24.014,
+    "trap": 29.27,
+    "protection": 23.05,
+    "liquidation": 21.95,
     "side": "LONG",
     "class": "crypto"
    },
@@ -256,13 +249,6 @@
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-26T03:06:28Z"
-   },
-   "XRP": {
-    "trap": 0.802467,
-    "protection": 0.6319,
-    "liquidation": 0.6019,
-    "side": "LONG",
-    "class": "crypto"
    },
    "ANT": {
     "trap": 154.69,
@@ -353,12 +339,12 @@
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 13,
+   "value": 12,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-26T02:53:10.041Z",
-   "fetched_at": 1798254049.7814295,
+   "update_time": "2026-12-26T04:53:10.078Z",
+   "fetched_at": 1798261249.055226,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -375,5 +361,5 @@
    }
   }
  },
- "sig": "Zgvvelae7QrO-lZOvAZ0yuVSvyrvhAmkvsmc9bQIz3Twc2fszBsFZDb5qcPWJySsU7R2irgH0l1Nv1EG4mQpBQ"
+ "sig": "Gg9HQiXaPtJV95yXBULtl--2Lkh4sP34bR_7RF-8UzejDx6Lmc1ORVz3JBgGpSxpMP4TnxxfbeU2wUzlWRHSAw"
 }
