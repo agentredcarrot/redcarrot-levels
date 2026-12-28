@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-28T21:24:43Z",
+  "as_of": "2026-12-28T23:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -207,9 +207,9 @@
     "class": "crypto"
    },
    "VVV": {
-    "trap": 32.2,
-    "protection": 25.36,
-    "liquidation": 24.15,
+    "trap": 32.43,
+    "protection": 25.54,
+    "liquidation": 24.32,
     "side": "LONG",
     "class": "crypto"
    },
@@ -328,10 +328,24 @@
     "side": "SHORT",
     "class": "crypto"
    },
+   "PUMP": {
+    "trap": 0.00354,
+    "protection": 0.0042143,
+    "liquidation": 0.004425,
+    "side": "SHORT",
+    "class": "crypto"
+   },
    "NEAR": {
     "trap": 3.05,
     "protection": 3.631,
     "liquidation": 3.8125,
+    "side": "SHORT",
+    "class": "crypto"
+   },
+   "VVV": {
+    "trap": 37.5,
+    "protection": 44.6429,
+    "liquidation": 46.875,
     "side": "SHORT",
     "class": "crypto"
    },
@@ -356,8 +370,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-28T20:53:10.034Z",
-   "fetched_at": 1798491649.4148402,
+   "update_time": "2026-12-28T22:53:10.032Z",
+   "fetched_at": 1798498849.7057939,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -374,5 +388,5 @@
    }
   }
  },
- "sig": "IfMVj5TZgK5Xls2RClUiSuzCaqXP9sClRrTXFeWdAJHrgs3jgNC8_pTN0G17ntrNlBy-TjGAcFXSsTu6z9PKDA"
+ "sig": "zAE05kIh5dCAxQVXbm2ASV0f6Nuild5Gs2C8WlKjATQLrIAtWBW2yfpMTpvU62tBCmYoNYZ5kZ42UMDsE98KBQ"
 }
