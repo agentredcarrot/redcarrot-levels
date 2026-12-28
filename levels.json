@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-28T11:24:43Z",
+  "as_of": "2026-12-28T13:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -186,9 +186,9 @@
     "as_of": "2026-12-28T11:06:37Z"
    },
    "AAVE": {
-    "trap": 88.42,
-    "protection": 69.63,
-    "liquidation": 66.32,
+    "trap": 90.57,
+    "protection": 71.32,
+    "liquidation": 67.92,
     "side": "LONG",
     "class": "crypto"
    },
@@ -357,8 +357,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-28T10:53:10.025Z",
-   "fetched_at": 1798455649.2544444,
+   "update_time": "2026-12-28T12:53:10.023Z",
+   "fetched_at": 1798462849.365316,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -375,5 +375,5 @@
    }
   }
  },
- "sig": "lDzYvjKqBAi12WPSfAGDsp__Cs4r4W_uqifJ5J6aAWaKPUbe9ZkNwIre9IbjLf4g39pBv_Is2xlu-B8Ba9lsCw"
+ "sig": "Rpt5mb4ez-L5TQR_2O1GjJkS50nYUr7cBdNxLmxMoXT-g53FFHkMz6apoxKne5J1K-da5SY-IfjaMWf0TBFrCg"
 }
