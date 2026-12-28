@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-28T15:24:43Z",
+  "as_of": "2026-12-28T17:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -50,14 +50,6 @@
     "liquidation": 110.2,
     "side": "LONG",
     "class": "equity"
-   },
-   "SKHYNIXUSD": {
-    "trap": 847.968,
-    "protection": 667.775,
-    "liquidation": 635.976,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-28T03:05:06Z"
    },
    "HYPE": {
     "trap": 66.1129,
@@ -139,9 +131,9 @@
     "as_of": "2026-12-28T11:06:37Z"
    },
    "HOOD": {
-    "trap": 73.66,
-    "protection": 58.01,
-    "liquidation": 55.24,
+    "trap": 72.84,
+    "protection": 57.36,
+    "liquidation": 54.63,
     "side": "LONG",
     "class": "equity"
    },
@@ -357,8 +349,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-28T14:53:10.579Z",
-   "fetched_at": 1798470050.3453405,
+   "update_time": "2026-12-28T16:53:10.634Z",
+   "fetched_at": 1798477249.803878,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -375,5 +367,5 @@
    }
   }
  },
- "sig": "NlueHP6ty-ZvX4Ipbwan4ZJ2Earl9PuZHClH7urxj4Zvrq2OwI_KUf-gkYTgGJxDPh9n5fPwM9R5rDq5h_0YAw"
+ "sig": "iuMs_zZcO8secS9qiiTRXt_AgFX4umKaJ-UdmWJuMVEXjoOBLIGvdbaPdJ6RYF1_w-LcDq7XgNSba-26QTTWCg"
 }
