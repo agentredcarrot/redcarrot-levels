@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-29T11:24:44Z",
+  "as_of": "2026-12-29T13:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -38,8 +38,8 @@
    },
    "NVDA": {
     "trap": 139.842,
-    "protection": 110.126,
-    "liquidation": 104.882,
+    "protection": 110.1,
+    "liquidation": 104.9,
     "side": "LONG",
     "class": "equity"
    },
@@ -130,9 +130,9 @@
     "as_of": "2026-12-29T11:07:23Z"
    },
    "HOOD": {
-    "trap": 67.07,
-    "protection": 52.82,
-    "liquidation": 50.3,
+    "trap": 72.84,
+    "protection": 57.36,
+    "liquidation": 54.63,
     "side": "LONG",
     "class": "equity"
    },
@@ -140,14 +140,6 @@
     "trap": 0.0954662,
     "protection": 0.0751796,
     "liquidation": 0.0715997,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-29T11:07:23Z"
-   },
-   "PUMP": {
-    "trap": 0.00345538,
-    "protection": 0.00272111,
-    "liquidation": 0.00259153,
     "side": "LONG",
     "class": "crypto",
     "as_of": "2026-12-29T11:07:23Z"
@@ -192,9 +184,9 @@
     "class": "crypto"
    },
    "VVV": {
-    "trap": 34.44,
-    "protection": 27.12,
-    "liquidation": 25.83,
+    "trap": 34.9,
+    "protection": 27.48,
+    "liquidation": 26.17,
     "side": "LONG",
     "class": "crypto"
    },
@@ -224,8 +216,8 @@
    },
    "CRWV": {
     "trap": 57.2482,
-    "protection": 45.083,
-    "liquidation": 42.9361,
+    "protection": 45.08,
+    "liquidation": 42.94,
     "side": "LONG",
     "class": "equity"
    },
@@ -351,12 +343,12 @@
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 12,
+   "value": 13,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-29T10:53:10.041Z",
-   "fetched_at": 1798542048.7151277,
+   "update_time": "2026-12-29T12:53:10.038Z",
+   "fetched_at": 1798549250.860405,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -373,5 +365,5 @@
    }
   }
  },
- "sig": "QK-Yja5dy3NFI9qeLjHLFrScTdqsj85_ln-t3-uR41_0sa3D4yLjb4tShRwNsfX6vhMy_qhjyJsWDdUVl3TRDg"
+ "sig": "69FiBFI1zyNP7CPjIbvfOeo7JErC5dhMevvt5tEcEuVEl7UKhWmw1-K3a0z9yQMJUf1W7j3TuVELIoJdVKoaDg"
 }
