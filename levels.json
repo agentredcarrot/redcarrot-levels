@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-29T21:24:44Z",
+  "as_of": "2026-12-29T23:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -98,6 +98,14 @@
     "class": "equity",
     "as_of": "2026-12-29T19:05:25Z"
    },
+   "LIT": {
+    "trap": 2.1942,
+    "protection": 1.728,
+    "liquidation": 1.6457,
+    "side": "LONG",
+    "class": "crypto",
+    "as_of": "2026-12-29T19:05:25Z"
+   },
    "ETH": {
     "trap": 1473.98,
     "protection": 1160.76,
@@ -107,9 +115,9 @@
     "as_of": "2026-12-29T19:05:25Z"
    },
    "DOGE": {
-    "trap": 0.0425,
-    "protection": 0.0335,
-    "liquidation": 0.0319,
+    "trap": 0.0458,
+    "protection": 0.0361,
+    "liquidation": 0.0343,
     "side": "LONG",
     "class": "crypto"
    },
@@ -184,9 +192,9 @@
     "class": "crypto"
    },
    "VVV": {
-    "trap": 32.89,
-    "protection": 25.9,
-    "liquidation": 24.66,
+    "trap": 32.73,
+    "protection": 25.77,
+    "liquidation": 24.54,
     "side": "LONG",
     "class": "crypto"
    },
@@ -284,9 +292,9 @@
     "class": "equity"
    },
    "GRAM": {
-    "trap": 0.723,
-    "protection": 0.860714,
-    "liquidation": 0.90375,
+    "trap": 0.703,
+    "protection": 0.836905,
+    "liquidation": 0.87875,
     "side": "SHORT",
     "class": "crypto"
    },
@@ -305,9 +313,9 @@
     "class": "crypto"
    },
    "VVV": {
-    "trap": 41.0,
-    "protection": 48.809524,
-    "liquidation": 51.25,
+    "trap": 38.7,
+    "protection": 46.071429,
+    "liquidation": 48.375,
     "side": "SHORT",
     "class": "crypto"
    },
@@ -332,8 +340,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-29T20:53:10.037Z",
-   "fetched_at": 1798578052.1092613,
+   "update_time": "2026-12-29T22:53:10.025Z",
+   "fetched_at": 1798585250.8668125,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -350,5 +358,5 @@
    }
   }
  },
- "sig": "CDelvL1aEBJBog0QeNUBrnYdP-uBDVH7aANLpVBqFNs5rGKnYA6RfkgImnm4XsAxl5U373ymY7bMlAVG-PMZAg"
+ "sig": "uvi6jXjUckWwIPbEd8H-q76DkVkb1tLfUPuluAzZ_fkZFY3dfGTn213gUvp3YCyeG69WQy1l22gvJCcOnGM6BQ"
 }
