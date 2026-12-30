@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-30T03:24:43Z",
+  "as_of": "2026-12-30T05:24:44Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -75,13 +75,6 @@
     "class": "crypto",
     "as_of": "2026-12-30T03:06:50Z"
    },
-   "ZEC": {
-    "trap": 868.18,
-    "protection": 683.69,
-    "liquidation": 651.13,
-    "side": "LONG",
-    "class": "crypto"
-   },
    "SNDK": {
     "trap": 85.503,
     "protection": 67.333,
@@ -131,9 +124,9 @@
     "as_of": "2026-12-30T03:06:50Z"
    },
    "DOGE": {
-    "trap": 0.045429,
-    "protection": 0.035776,
-    "liquidation": 0.034072,
+    "trap": 0.0425,
+    "protection": 0.0335,
+    "liquidation": 0.0319,
     "side": "LONG",
     "class": "crypto"
    },
@@ -146,9 +139,9 @@
     "as_of": "2026-12-30T03:06:50Z"
    },
    "HOOD": {
-    "trap": 71.246,
-    "protection": 56.106,
-    "liquidation": 53.434,
+    "trap": 67.07,
+    "protection": 52.82,
+    "liquidation": 50.3,
     "side": "LONG",
     "class": "equity"
    },
@@ -176,14 +169,6 @@
     "class": "commodity",
     "as_of": "2026-12-30T03:06:50Z"
    },
-   "NEAR": {
-    "trap": 2.2629,
-    "protection": 1.7821,
-    "liquidation": 1.6972,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-30T03:06:50Z"
-   },
    "PENGU": {
     "trap": 0.0033032,
     "protection": 0.0026013,
@@ -208,9 +193,9 @@
     "class": "crypto"
    },
    "VVV": {
-    "trap": 35.99,
-    "protection": 28.342,
-    "liquidation": 26.992,
+    "trap": 32.84,
+    "protection": 25.87,
+    "liquidation": 24.63,
     "side": "LONG",
     "class": "crypto"
    },
@@ -372,8 +357,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-30T02:53:10.058Z",
-   "fetched_at": 1798599651.3343768,
+   "update_time": "2026-12-30T04:53:10.036Z",
+   "fetched_at": 1798606851.8388793,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -390,5 +375,5 @@
    }
   }
  },
- "sig": "dHpwWmLCPvb7VtcsNaE_baV0-ofXgHBavI9JrUJHJJ0FGU9bXuLInuSCj-ku-fSN5q1zpwNCtzrUkwtofZRCAA"
+ "sig": "bzU0uJRGQxFtO5a99wD6gUGeJqKBhjrkuQcc1RssK87qAYq-isqUA4uoa8rScBhwfcH32bK6B190Gg1LMipcBg"
 }
