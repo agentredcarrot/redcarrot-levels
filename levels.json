@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2026-12-30T13:24:43Z",
+  "as_of": "2026-12-30T15:24:44Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -67,13 +67,6 @@
     "class": "crypto",
     "as_of": "2026-12-30T11:06:01Z"
    },
-   "WIF": {
-    "trap": 0.11896,
-    "protection": 0.0937,
-    "liquidation": 0.0892,
-    "side": "LONG",
-    "class": "crypto"
-   },
    "ZEC": {
     "trap": 933.94,
     "protection": 735.5,
@@ -112,14 +105,6 @@
     "side": "LONG",
     "class": "equity",
     "as_of": "2026-12-30T11:06:01Z"
-   },
-   "LIT": {
-    "trap": 2.1544,
-    "protection": 1.6966,
-    "liquidation": 1.6158,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2026-12-30T03:06:50Z"
    },
    "ETH": {
     "trap": 1558.9,
@@ -192,16 +177,16 @@
     "as_of": "2026-12-30T11:06:01Z"
    },
    "AAVE": {
-    "trap": 89.31,
-    "protection": 70.33,
-    "liquidation": 66.98,
+    "trap": 92.8,
+    "protection": 73.08,
+    "liquidation": 69.6,
     "side": "LONG",
     "class": "crypto"
    },
    "VVV": {
-    "trap": 32.9,
-    "protection": 25.91,
-    "liquidation": 24.68,
+    "trap": 32.5,
+    "protection": 25.6,
+    "liquidation": 24.38,
     "side": "LONG",
     "class": "crypto"
    },
@@ -321,6 +306,13 @@
     "side": "SHORT",
     "class": "crypto"
    },
+   "PUMP": {
+    "trap": 0.00375,
+    "protection": 0.0044643,
+    "liquidation": 0.0046875,
+    "side": "SHORT",
+    "class": "crypto"
+   },
    "NEAR": {
     "trap": 3.05,
     "protection": 3.631,
@@ -352,12 +344,12 @@
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 13,
+   "value": 14,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2026-12-30T12:53:10.044Z",
-   "fetched_at": 1798635650.9387414,
+   "update_time": "2026-12-30T14:53:10.032Z",
+   "fetched_at": 1798642855.8333428,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -374,5 +366,5 @@
    }
   }
  },
- "sig": "59_-HU4--WHBskrbaZko1rNyF6mU-ni6CzNbKugPnfKrXeYUQvCP5Fr5VrG3JYVmMg2mEq8Xw8mJ69GbbQ9xBw"
+ "sig": "9xo8V3iFvmjXK1aYxebJewSgY9ZZe5ei7j5xJxvwfKteFOkPTPwS6XEmAPfGcvRV_cVZIy0yYiZbTxASJrs0Bg"
 }
