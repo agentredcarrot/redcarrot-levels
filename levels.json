@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2027-01-01T03:24:43Z",
+  "as_of": "2027-01-01T05:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -52,14 +52,6 @@
     "class": "equity",
     "as_of": "2027-01-01T03:07:55Z"
    },
-   "SKHYNIXUSD": {
-    "trap": 819.99,
-    "protection": 645.74,
-    "liquidation": 614.99,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-31T03:08:07Z"
-   },
    "HYPE": {
     "trap": 68.53,
     "protection": 53.97,
@@ -98,14 +90,6 @@
     "side": "LONG",
     "class": "equity",
     "as_of": "2027-01-01T03:07:55Z"
-   },
-   "SAMSUNGUSD": {
-    "trap": 129.03,
-    "protection": 101.61,
-    "liquidation": 96.773,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2026-12-31T03:08:07Z"
    },
    "MU": {
     "trap": 670.57,
@@ -191,9 +175,9 @@
     "as_of": "2027-01-01T03:07:55Z"
    },
    "AAVE": {
-    "trap": 92.8,
-    "protection": 73.08,
-    "liquidation": 69.6,
+    "trap": 89.31,
+    "protection": 70.33,
+    "liquidation": 66.98,
     "side": "LONG",
     "class": "crypto"
    },
@@ -377,8 +361,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2027-01-01T02:53:10.028Z",
-   "fetched_at": 1798772454.8911572,
+   "update_time": "2027-01-01T04:53:10.035Z",
+   "fetched_at": 1798779649.7753327,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -395,5 +379,5 @@
    }
   }
  },
- "sig": "ejW3C4Oxdd5eyz89YevNlszQCr7wQyleEdmrU9AXz8VOv5eb6IFXQDUuOFgrP9iIehfvppvtu2a44kSlpk5NBg"
+ "sig": "Tghif6k63rxkWQ9zJhR46CYDffSeXc3Rwuy8m-rn-93ZKlXfYgwdmUDs7bzla8kOXgPjvq7isKQYvSBeEm3ABA"
 }
