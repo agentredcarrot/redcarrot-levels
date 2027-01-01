@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2027-01-01T11:24:43Z",
+  "as_of": "2027-01-01T13:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -54,8 +54,8 @@
    },
    "HYPE": {
     "trap": 70.048,
-    "protection": 55.163,
-    "liquidation": 52.536,
+    "protection": 55.16,
+    "liquidation": 52.54,
     "side": "LONG",
     "class": "crypto"
    },
@@ -161,8 +161,8 @@
    },
    "PENGU": {
     "trap": 0.0035007,
-    "protection": 0.0027568,
-    "liquidation": 0.0026255,
+    "protection": 0.0028,
+    "liquidation": 0.0026,
     "side": "LONG",
     "class": "crypto"
    },
@@ -333,13 +333,6 @@
     "side": "SHORT",
     "class": "crypto"
    },
-   "PUMP": {
-    "trap": 0.00375,
-    "protection": 0.0044643,
-    "liquidation": 0.0046875,
-    "side": "SHORT",
-    "class": "crypto"
-   },
    "NEAR": {
     "trap": 3.05,
     "protection": 3.631,
@@ -368,8 +361,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2027-01-01T10:53:10.153Z",
-   "fetched_at": 1798801250.9186435,
+   "update_time": "2027-01-01T12:53:10.034Z",
+   "fetched_at": 1798808449.0266685,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -386,5 +379,5 @@
    }
   }
  },
- "sig": "0gjSlhJBNmVgChVzKQILUIBIKotGWOq1pQZuOezulG9WyQ-vaKcC4m4sXk475ld5blG_JOgjICFH8aP_rexUDQ"
+ "sig": "Yef6_7sFascdWwX6AWKnoGm9UERRUvQOMxXE0EiXSP0nTLqQOJmfVU3vNwAIvDoAAPVnVz8Sxa004pE8gm6SDg"
 }
