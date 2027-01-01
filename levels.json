@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2027-01-01T05:24:43Z",
+  "as_of": "2027-01-01T07:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -108,9 +108,9 @@
     "as_of": "2027-01-01T03:07:55Z"
    },
    "DOGE": {
-    "trap": 0.0453,
-    "protection": 0.0357,
-    "liquidation": 0.034,
+    "trap": 0.0459,
+    "protection": 0.0362,
+    "liquidation": 0.0344,
     "side": "LONG",
     "class": "crypto"
    },
@@ -123,9 +123,9 @@
     "as_of": "2027-01-01T03:07:55Z"
    },
    "HOOD": {
-    "trap": 66.63,
-    "protection": 52.47,
-    "liquidation": 49.97,
+    "trap": 69.22,
+    "protection": 54.51,
+    "liquidation": 51.91,
     "side": "LONG",
     "class": "equity"
    },
@@ -153,9 +153,9 @@
     "as_of": "2027-01-01T03:07:55Z"
    },
    "NEAR": {
-    "trap": 2.46,
-    "protection": 1.94,
-    "liquidation": 1.85,
+    "trap": 2.5,
+    "protection": 1.97,
+    "liquidation": 1.88,
     "side": "LONG",
     "class": "crypto"
    },
@@ -175,9 +175,9 @@
     "as_of": "2027-01-01T03:07:55Z"
    },
    "AAVE": {
-    "trap": 89.31,
-    "protection": 70.33,
-    "liquidation": 66.98,
+    "trap": 92.8,
+    "protection": 73.08,
+    "liquidation": 69.6,
     "side": "LONG",
     "class": "crypto"
    },
@@ -304,6 +304,13 @@
     "side": "SHORT",
     "class": "crypto"
    },
+   "ZEC": {
+    "trap": 1044.0,
+    "protection": 1242.86,
+    "liquidation": 1305.0,
+    "side": "SHORT",
+    "class": "crypto"
+   },
    "MRVL": {
     "trap": 164.0,
     "protection": 195.24,
@@ -312,12 +319,12 @@
     "class": "equity"
    },
    "LIT": {
-    "trap": 2.57,
-    "protection": 3.059524,
-    "liquidation": 3.2125,
+    "trap": 2.47,
+    "protection": 2.940476,
+    "liquidation": 3.0875,
     "side": "SHORT",
     "class": "crypto",
-    "as_of": "2026-12-31T23:07:15Z"
+    "as_of": "2027-01-01T07:07:01Z"
    },
    "GRAM": {
     "trap": 0.715,
@@ -357,12 +364,12 @@
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 14,
+   "value": 15,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2027-01-01T04:53:10.035Z",
-   "fetched_at": 1798779649.7753327,
+   "update_time": "2027-01-01T06:53:10.096Z",
+   "fetched_at": 1798786849.1106992,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -379,5 +386,5 @@
    }
   }
  },
- "sig": "Tghif6k63rxkWQ9zJhR46CYDffSeXc3Rwuy8m-rn-93ZKlXfYgwdmUDs7bzla8kOXgPjvq7isKQYvSBeEm3ABA"
+ "sig": "EqGOoatcCA_UwnB_gOWYz3p5ZLdR1RGN7cPetP7okg2S7DVYWrfZM2n3PRSurn0kA1Lk4AQsTotK5hDuz9oAAw"
 }
