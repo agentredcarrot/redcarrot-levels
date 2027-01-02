@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2027-01-02T03:24:43Z",
+  "as_of": "2027-01-02T05:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -9,24 +9,21 @@
     "protection": 36603.0,
     "liquidation": 34860.0,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "crypto"
    },
    "SOL": {
     "trap": 57.0468,
     "protection": 44.9244,
     "liquidation": 42.7851,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "crypto"
    },
    "SUI": {
     "trap": 0.51974,
     "protection": 0.409295,
     "liquidation": 0.389805,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "crypto"
    },
    "TSLA": {
     "trap": 383.983,
@@ -57,24 +54,14 @@
     "protection": 52.6997,
     "liquidation": 50.1902,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "crypto"
    },
    "WIF": {
     "trap": 0.106083,
     "protection": 0.0835404,
     "liquidation": 0.0795623,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
-   },
-   "ZEC": {
-    "trap": 934.867,
-    "protection": 736.207,
-    "liquidation": 701.15,
-    "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "crypto"
    },
    "SNDK": {
     "trap": 81.2231,
@@ -105,8 +92,7 @@
     "protection": 1197.56,
     "liquidation": 1140.53,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "crypto"
    },
    "DOGE": {
     "trap": 0.0431,
@@ -120,8 +106,7 @@
     "protection": 0.521751,
     "liquidation": 0.496906,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "crypto"
    },
    "HOOD": {
     "trap": 66.63,
@@ -140,11 +125,10 @@
    },
    "PUMP": {
     "trap": 0.00346474,
-    "protection": 0.00272848,
-    "liquidation": 0.00259855,
+    "protection": 0.0027,
+    "liquidation": 0.0026,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "crypto"
    },
    "XAU": {
     "trap": 3504.15,
@@ -159,29 +143,26 @@
     "protection": 1.96126,
     "liquidation": 1.86787,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "crypto"
    },
    "PENGU": {
     "trap": 0.00329039,
     "protection": 0.00259118,
     "liquidation": 0.00246779,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "crypto"
    },
    "AVAX": {
     "trap": 5.2437,
     "protection": 4.12941,
     "liquidation": 3.93277,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "crypto"
    },
    "AAVE": {
-    "trap": 90.37,
-    "protection": 71.17,
-    "liquidation": 67.78,
+    "trap": 89.31,
+    "protection": 70.33,
+    "liquidation": 66.98,
     "side": "LONG",
     "class": "crypto"
    },
@@ -237,8 +218,7 @@
     "protection": 350.425,
     "liquidation": 333.738,
     "side": "LONG",
-    "class": "equity",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "equity"
    },
    "SKHY": {
     "trap": 112.019,
@@ -253,8 +233,7 @@
     "protection": 0.560551,
     "liquidation": 0.533858,
     "side": "LONG",
-    "class": "crypto",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "crypto"
    },
    "ANT": {
     "trap": 139.358,
@@ -269,8 +248,7 @@
     "protection": 298.713,
     "liquidation": 284.489,
     "side": "LONG",
-    "class": "unknown",
-    "as_of": "2027-01-02T03:05:56Z"
+    "class": "unknown"
    }
   },
   "levels_short": {
@@ -380,8 +358,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2027-01-02T02:53:10.038Z",
-   "fetched_at": 1798858851.6522746,
+   "update_time": "2027-01-02T04:53:10.030Z",
+   "fetched_at": 1798866048.7195952,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -398,5 +376,5 @@
    }
   }
  },
- "sig": "yv_3FyALYzwSfz-KpH-Ok2XIBdRMQDVOujphER-uw0b-wxIK0lz6hr9w3NNztxNEZY_57W1-F671Zz6GMb5CCA"
+ "sig": "tML_E4_H_Nbx4HjRFEho5EuE-0gV48UHPZjepwRcsgiE0gydspLlkmC22suUv5QSrEQV_cIVBUqQM5pFQiGKCQ"
 }
