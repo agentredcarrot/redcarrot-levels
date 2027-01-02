@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2027-01-02T07:24:44Z",
+  "as_of": "2027-01-02T09:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -55,13 +55,6 @@
     "side": "LONG",
     "class": "crypto"
    },
-   "GRAM": {
-    "trap": 0.662541,
-    "protection": 0.521751,
-    "liquidation": 0.496906,
-    "side": "LONG",
-    "class": "crypto"
-   },
    "HOOD": {
     "trap": 66.63,
     "protection": 52.47,
@@ -107,9 +100,9 @@
     "class": "crypto"
    },
    "AAVE": {
-    "trap": 89.31,
-    "protection": 70.33,
-    "liquidation": 66.98,
+    "trap": 90.0,
+    "protection": 70.87,
+    "liquidation": 67.5,
     "side": "LONG",
     "class": "crypto"
    },
@@ -128,36 +121,12 @@
     "class": "commodity",
     "as_of": "2027-01-02T03:05:56Z"
    },
-   "GOOGL": {
-    "trap": 274.534,
-    "protection": 216.195,
-    "liquidation": 205.9,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2027-01-02T03:05:56Z"
-   },
-   "CBRS": {
-    "trap": 106.941,
-    "protection": 84.216,
-    "liquidation": 80.2057,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2027-01-02T03:05:56Z"
-   },
    "MSFT": {
     "trap": 444.984,
     "protection": 350.425,
     "liquidation": 333.738,
     "side": "LONG",
     "class": "equity"
-   },
-   "SKHY": {
-    "trap": 112.019,
-    "protection": 88.215,
-    "liquidation": 84.0143,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2027-01-02T03:05:56Z"
    },
    "XRP": {
     "trap": 0.71181,
@@ -289,8 +258,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2027-01-02T06:53:10.050Z",
-   "fetched_at": 1798873249.0324452,
+   "update_time": "2027-01-02T08:53:10.021Z",
+   "fetched_at": 1798880448.981806,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -307,5 +276,5 @@
    }
   }
  },
- "sig": "SjIc700KySZulAmVQUHiURKLLFBOzMX5gQXvqWYaSrn0piX7704sjE3nimqh6GF_6boz8ReWthkNkHTZPLtbAA"
+ "sig": "xR6Y4Xvr8V1O7SnnW5sYOME-0wqFpuTT9EU9hJAlD87zxAcWpy2KzXgEejTCFw1abAXLDPM8-BnEPppyrk8bCA"
 }
