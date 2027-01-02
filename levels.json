@@ -1,23 +1,9 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2027-01-01T23:24:43Z",
+  "as_of": "2027-01-02T01:24:43Z",
   "interval_hours": 12,
   "levels": {
-   "SOL": {
-    "trap": 58.3205,
-    "protection": 45.93,
-    "liquidation": 43.74,
-    "side": "LONG",
-    "class": "crypto"
-   },
-   "SUI": {
-    "trap": 0.53219,
-    "protection": 0.4191,
-    "liquidation": 0.3991,
-    "side": "LONG",
-    "class": "crypto"
-   },
    "TSLA": {
     "trap": 380.31,
     "protection": 299.49,
@@ -33,29 +19,6 @@
     "side": "LONG",
     "class": "equity",
     "as_of": "2027-01-01T16:15:07Z"
-   },
-   "MRVL": {
-    "trap": 153.16,
-    "protection": 120.61,
-    "liquidation": 114.87,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2027-01-01T16:15:07Z"
-   },
-   "SAMSUNGUSD": {
-    "trap": 127.95,
-    "protection": 100.76,
-    "liquidation": 95.963,
-    "side": "LONG",
-    "class": "equity",
-    "as_of": "2027-01-01T16:15:07Z"
-   },
-   "ETH": {
-    "trap": 1527.91,
-    "protection": 1203.0,
-    "liquidation": 1146.0,
-    "side": "LONG",
-    "class": "crypto"
    },
    "DOGE": {
     "trap": 0.0425,
@@ -237,12 +200,12 @@
   },
   "admin_wallet": "0x1db0f5B8069c3C107eC20f3DD0efA64aFA79D952",
   "fng": {
-   "value": 13,
+   "value": 12,
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2027-01-01T22:53:10.019Z",
-   "fetched_at": 1798844450.936983,
+   "update_time": "2027-01-02T00:53:10.021Z",
+   "fetched_at": 1798851649.8229268,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -259,5 +222,5 @@
    }
   }
  },
- "sig": "R91homRxuY6prA2O2_GOkdIsE_aW84DXb1wdsIcRKXYSV8nYW5Mi0BTPpsmjZIoMxMz5y42sL_RKsvn25Mv9Ag"
+ "sig": "U8wqoJvul0nSi-p3EALyNLsRtJi8Opx39kM8m8shSz1bYtODLP4glunGfidjeghaNWaQYA8f9k_33uyikpsTAg"
 }
