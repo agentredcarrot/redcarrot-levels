@@ -1,7 +1,7 @@
 {
  "payload": {
   "schema_version": 5,
-  "as_of": "2027-01-02T11:24:43Z",
+  "as_of": "2027-01-02T13:24:43Z",
   "interval_hours": 12,
   "levels": {
    "BTC": {
@@ -134,13 +134,6 @@
     "class": "crypto",
     "as_of": "2027-01-02T11:05:54Z"
    },
-   "PUMP": {
-    "trap": 0.0035199,
-    "protection": 0.00277192,
-    "liquidation": 0.00263992,
-    "side": "LONG",
-    "class": "crypto"
-   },
    "XAU": {
     "trap": 3507.37,
     "protection": 2762.05,
@@ -165,9 +158,9 @@
     "class": "crypto"
    },
    "AVAX": {
-    "trap": 5.2437,
-    "protection": 4.12941,
-    "liquidation": 3.93277,
+    "trap": 5.17,
+    "protection": 4.07,
+    "liquidation": 3.88,
     "side": "LONG",
     "class": "crypto"
    },
@@ -362,8 +355,8 @@
    "band": "extreme_fear",
    "classification": "Extreme fear",
    "source": "cmc_keyed",
-   "update_time": "2027-01-02T10:53:10.028Z",
-   "fetched_at": 1798887648.5203013,
+   "update_time": "2027-01-02T12:53:10.033Z",
+   "fetched_at": 1798894849.4339645,
    "via": "daemon_cache",
    "band_source": "daemon_committed",
    "long": {
@@ -380,5 +373,5 @@
    }
   }
  },
- "sig": "8JNtkCb0M1Vw2qmUTTqeCCKMKKW92THcfN2ON3dNfpt2qJBy60JFNUTn0ozHq7iI2VbkjPuZCHEQZEHYD86NDw"
+ "sig": "ke-MQTQNThbM1S2FGRZaQiEEPDJMM6ZHcKMmLpw9fggVSxB06rDKXqiwtwHXMLNGvzQWwAwy3zCZXas6XZIICA"
 }
